@@ -1,0 +1,79 @@
+{
+  "timezone": "America/New_York",
+  "categories": {
+    "movies": {
+      "enabled": true,
+      "top_n": 10,
+      "window_months": 3,
+      "region": "US",
+      "release_types": [2, 3, 4],
+      "max_candidates": 80,
+      "discover_pages": 6,
+      "min_tmdb_votes": 20,
+      "min_rating_sources": 2,
+      "max_premiere_age_days": 540,
+      "weights": {
+        "tomatoes": 0.35,
+        "popcorn": 0.25,
+        "letterboxd": 0.15,
+        "metacritic": 0.15,
+        "imdb": 0.10
+      },
+      "genre_adjustments": {
+        "Science Fiction": 8,
+        "Fantasy": 8,
+        "Horror": -6,
+        "Romance": -8
+      },
+      "biopic_adjustment": -6,
+      "genre_adjustment_cap": 12,
+      "exclude_genre_ids": [99],
+      "biopic_keywords": [
+        "biography",
+        "biopic",
+        "biographical",
+        "biographical drama"
+      ],
+      "concert_keywords": [
+        "concert film",
+        "live concert",
+        "concert tour",
+        "music concert"
+      ],
+      "nyt": {
+        "enabled": true,
+        "rss_url": "https://rss.nytimes.com/services/xml/rss/nyt/Movies.xml"
+      },
+      "youtube": {
+        "enabled": true,
+        "max_videos": 3,
+        "min_duration_seconds": 120,
+        "max_search_results": 25,
+        "subscriptions_csv": "subscriptions.csv",
+        "check_subscriptions_rss": true,
+        "rss_timeout_seconds": 6,
+        "exclude_title_terms": [
+          "official trailer",
+          "teaser trailer",
+          "final trailer",
+          "main trailer",
+          "trailer #",
+          "#shorts",
+          "full movie",
+          "soundtrack",
+          "ost ",
+          "clip (",
+          "movie clip",
+          "scene from",
+          "opening scene",
+          "post credit",
+          "ending explained"
+        ]
+      }
+    },
+    "tv": { "enabled": false },
+    "anime": { "enabled": false },
+    "manga": { "enabled": false },
+    "books": { "enabled": false }
+  }
+}

@@ -1,0 +1,85 @@
+name: Build media digest
+
+on:
+  schedule:
+    - cron: "0 12 1 * *"   # 1st of each month, 12:00 UTC (~7-8am ET)
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Build as of YYYY-MM-DD (blank = today; e.g. 2026-04-01 for Jan-Mar 2026)"
+        required: false
+        type: string
+      update_index:
+        description: "Update main index.html when using a custom date"
+        required: false
+        default: false
+        type: boolean
+      skip_youtube:
+        description: "Skip YouTube review lookup (faster testing)"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: media-digest
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Build digest
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+          MDBLIST_API_KEY: ${{ secrets.MDBLIST_API_KEY }}
+          OMDB_API_KEY: ${{ secrets.OMDB_API_KEY }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          INPUT_DATE: ${{ inputs.date }}
+          INPUT_UPDATE_INDEX: ${{ inputs.update_index }}
+          INPUT_SKIP_YOUTUBE: ${{ inputs.skip_youtube }}
+        run: |
+          ARGS=()
+          if [ -n "$INPUT_DATE" ]; then
+            ARGS+=(--date "$INPUT_DATE")
+          fi
+          if [ "$INPUT_UPDATE_INDEX" = "true" ]; then
+            ARGS+=(--update-index)
+          fi
+          if [ "$INPUT_SKIP_YOUTUBE" = "true" ]; then
+            ARGS+=(--skip-youtube)
+          fi
+          python build.py "${ARGS[@]}"
+      - name: Commit generated docs
+        env:
+          INPUT_DATE: ${{ inputs.date }}
+        run: |
+          git config user.name "media-digest-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add docs
+          git diff --cached --quiet || git commit -m "Update media digest (${INPUT_DATE:-scheduled})"
+          git push
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

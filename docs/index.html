@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Media Digest</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0e1a2b;--panel:#16263c;--ink:#e9eef5;--mute:#8fa3bd;--accent:#ffb703;--line:#25395a}
+@media(prefers-color-scheme:light){:root{--bg:#eef2f7;--panel:#fff;--ink:#0e1a2b;--mute:#566b87;--accent:#c47a00;--line:#d3dbe6}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif}
+main{max-width:740px;margin:0 auto;padding:48px 20px 64px}
+h1{font:700 44px/1 'Barlow Condensed',sans-serif;margin:0 0 8px}
+.sub{color:var(--mute);margin:0 0 24px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px}
+code{background:rgba(255,255,255,.08);padding:1px 6px;border-radius:4px;font-size:14px}
+@media(prefers-color-scheme:light){code{background:rgba(14,26,43,.08)}}
+a{color:var(--accent);text-decoration:none}
+</style></head><body><main>
+<h1>Media Digest</h1>
+<p class="sub">Top 10 movies from the previous 3 months.</p>
+<div class="card">
+<p><strong>First build pending.</strong> Add <code>TMDB_API_KEY</code>, <code>MDBLIST_API_KEY</code>, and <code>YOUTUBE_API_KEY</code> under <em>Settings → Secrets and variables → Actions</em>, then run <em>Actions → Build media digest → Run workflow</em>.</p>
+<p style="margin-bottom:0;color:var(--mute)">You can also pass a custom date like <code>2026-04-01</code> to backfill Jan–Mar 2026.</p>
+</div>
+</main></body></html>
