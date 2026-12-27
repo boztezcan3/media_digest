@@ -1,0 +1,1 @@
+"""Media digest category fetchers."""
