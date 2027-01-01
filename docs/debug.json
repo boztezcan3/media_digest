@@ -1,10 +1,17 @@
 {
-  "as_of": "2026-12-31",
-  "window_start": "2026-09-30",
-  "window_end": "2026-12-30",
+  "as_of": "2027-01-01",
+  "window_start": "2026-10-01",
+  "window_end": "2026-12-31",
   "candidates_checked": 71,
-  "scored_count": 70,
+  "scored_count": 69,
   "unscored": [
+    {
+      "title": "Revenge",
+      "tmdb_id": 1620334,
+      "sources_found": [
+        "imdb"
+      ]
+    },
     {
       "title": "Mission: Cross 2",
       "tmdb_id": 1579433,
@@ -21,11 +28,10 @@
       "genres": [
         "Animation",
         "Fantasy",
-        "Adventure",
-        "Family"
+        "Adventure"
       ],
       "is_biopic": false,
-      "tmdb_votes": 633,
+      "tmdb_votes": 642,
       "ratings": {
         "imdb": 83.0,
         "metacritic": 87.0,
@@ -64,7 +70,7 @@
         "Fantasy"
       ],
       "is_biopic": false,
-      "tmdb_votes": 6481,
+      "tmdb_votes": 6510,
       "ratings": {
         "imdb": 83.0,
         "metacritic": 88.0,
@@ -103,7 +109,7 @@
         "Comedy"
       ],
       "is_biopic": false,
-      "tmdb_votes": 9560,
+      "tmdb_votes": 9582,
       "ratings": {
         "imdb": 82.0,
         "metacritic": 77.0,
@@ -144,7 +150,7 @@
         "Comedy"
       ],
       "is_biopic": false,
-      "tmdb_votes": 367,
+      "tmdb_votes": 369,
       "ratings": {
         "imdb": 73.0,
         "metacritic": 74.0,
@@ -183,7 +189,7 @@
         "Adventure"
       ],
       "is_biopic": false,
-      "tmdb_votes": 8019,
+      "tmdb_votes": 8054,
       "ratings": {
         "imdb": 78.0,
         "metacritic": 66.0,
@@ -223,7 +229,7 @@
         "Mystery"
       ],
       "is_biopic": false,
-      "tmdb_votes": 567,
+      "tmdb_votes": 587,
       "ratings": {
         "imdb": 74.0,
         "metacritic": 74.0,
@@ -261,7 +267,7 @@
         "War"
       ],
       "is_biopic": false,
-      "tmdb_votes": 91,
+      "tmdb_votes": 94,
       "ratings": {
         "imdb": 82.0,
         "letterboxd": 80.0,
@@ -290,7 +296,7 @@
         "Comedy"
       ],
       "is_biopic": false,
-      "tmdb_votes": 188,
+      "tmdb_votes": 193,
       "ratings": {
         "imdb": 79.0,
         "metacritic": 81.0,
@@ -355,7 +361,7 @@
         "Action"
       ],
       "is_biopic": false,
-      "tmdb_votes": 395,
+      "tmdb_votes": 398,
       "ratings": {
         "imdb": 78.0,
         "metacritic": 74.0,
@@ -398,7 +404,7 @@
         "Adventure"
       ],
       "is_biopic": false,
-      "tmdb_votes": 3201,
+      "tmdb_votes": 3217,
       "ratings": {
         "imdb": 74.0,
         "metacritic": 79.0,
@@ -442,7 +448,7 @@
         "Drama"
       ],
       "is_biopic": false,
-      "tmdb_votes": 577,
+      "tmdb_votes": 579,
       "ratings": {
         "imdb": 77.0,
         "tomatoes": 92.0,
@@ -473,7 +479,7 @@
         "War"
       ],
       "is_biopic": false,
-      "tmdb_votes": 460,
+      "tmdb_votes": 467,
       "ratings": {
         "imdb": 80.0,
         "metacritic": 78.0,
@@ -507,7 +513,7 @@
         "Thriller"
       ],
       "is_biopic": false,
-      "tmdb_votes": 463,
+      "tmdb_votes": 468,
       "ratings": {
         "imdb": 81.0,
         "metacritic": 77.0,
@@ -539,7 +545,7 @@
         "Drama"
       ],
       "is_biopic": false,
-      "tmdb_votes": 188,
+      "tmdb_votes": 192,
       "ratings": {
         "imdb": 75.0,
         "metacritic": 95.0,
@@ -574,7 +580,7 @@
         "Animation"
       ],
       "is_biopic": false,
-      "tmdb_votes": 1832,
+      "tmdb_votes": 1842,
       "ratings": {
         "imdb": 72.0,
         "metacritic": 77.0,
@@ -599,6 +605,38 @@
       "info_url": "https://www.themoviedb.org/movie/1204680"
     },
     {
+      "title": "De Gaulle: Libert\u00e9",
+      "year": "2026",
+      "release_date": "2026-12-04",
+      "genres": [
+        "History",
+        "Drama",
+        "War"
+      ],
+      "is_biopic": false,
+      "tmdb_votes": 298,
+      "ratings": {
+        "imdb": 78.0,
+        "tomatoes": 96.0,
+        "popcorn": 84.0,
+        "letterboxd": 78.0
+      },
+      "score": {
+        "base_score": 87.2,
+        "raw_adjustment": 0.0,
+        "adjustment": 0.0,
+        "adjustments": [],
+        "total_score": 87.2,
+        "sources_used": [
+          "tomatoes",
+          "popcorn",
+          "letterboxd",
+          "imdb"
+        ]
+      },
+      "info_url": "https://www.themoviedb.org/movie/1165369"
+    },
+    {
       "title": "Dune: Part Three",
       "year": "2026",
       "release_date": "2026-12-18",
@@ -608,7 +646,7 @@
         "Action"
       ],
       "is_biopic": false,
-      "tmdb_votes": 1084,
+      "tmdb_votes": 1132,
       "ratings": {
         "imdb": 77.0,
         "metacritic": 65.0,
@@ -638,40 +676,6 @@
       "info_url": "https://www.themoviedb.org/movie/1170608"
     },
     {
-      "title": "The Only Living Pickpocket in New York",
-      "year": "2026",
-      "release_date": "2026-10-16",
-      "genres": [
-        "Drama",
-        "Thriller",
-        "Crime"
-      ],
-      "is_biopic": false,
-      "tmdb_votes": 176,
-      "ratings": {
-        "imdb": 70.0,
-        "metacritic": 82.0,
-        "tomatoes": 97.0,
-        "popcorn": 90.0,
-        "letterboxd": 70.0
-      },
-      "score": {
-        "base_score": 86.2,
-        "raw_adjustment": 0.0,
-        "adjustment": 0.0,
-        "adjustments": [],
-        "total_score": 86.2,
-        "sources_used": [
-          "tomatoes",
-          "popcorn",
-          "letterboxd",
-          "metacritic",
-          "imdb"
-        ]
-      },
-      "info_url": "https://www.themoviedb.org/movie/1458099"
-    },
-    {
       "title": "The Debut",
       "year": "2026",
       "release_date": "2026-12-11",
@@ -681,7 +685,7 @@
         "Drama"
       ],
       "is_biopic": false,
-      "tmdb_votes": 39,
+      "tmdb_votes": 45,
       "ratings": {
         "imdb": 78.0,
         "metacritic": 77.0,
@@ -715,7 +719,7 @@
         "Fantasy"
       ],
       "is_biopic": false,
-      "tmdb_votes": 137,
+      "tmdb_votes": 139,
       "ratings": {
         "imdb": 80.0,
         "metacritic": 58.0,
@@ -754,7 +758,7 @@
         "Fantasy"
       ],
       "is_biopic": false,
-      "tmdb_votes": 215,
+      "tmdb_votes": 219,
       "ratings": {
         "imdb": 72.0,
         "metacritic": 70.0,
@@ -795,7 +799,7 @@
         "Drama"
       ],
       "is_biopic": false,
-      "tmdb_votes": 295,
+      "tmdb_votes": 298,
       "ratings": {
         "imdb": 74.0,
         "metacritic": 78.0,
@@ -831,7 +835,7 @@
         "Fantasy"
       ],
       "is_biopic": false,
-      "tmdb_votes": 1512,
+      "tmdb_votes": 1519,
       "ratings": {
         "imdb": 63.0,
         "metacritic": 70.0,
@@ -871,7 +875,7 @@
         "Thriller"
       ],
       "is_biopic": false,
-      "tmdb_votes": 1671,
+      "tmdb_votes": 1672,
       "ratings": {
         "imdb": 70.0,
         "tomatoes": 83.0,
@@ -902,7 +906,7 @@
         "History"
       ],
       "is_biopic": false,
-      "tmdb_votes": 167,
+      "tmdb_votes": 169,
       "ratings": {
         "imdb": 72.0,
         "metacritic": 86.0,
@@ -936,7 +940,7 @@
         "Thriller"
       ],
       "is_biopic": false,
-      "tmdb_votes": 2908,
+      "tmdb_votes": 2915,
       "ratings": {
         "imdb": 61.0,
         "metacritic": 69.0,
@@ -975,7 +979,7 @@
         "Adventure"
       ],
       "is_biopic": false,
-      "tmdb_votes": 996,
+      "tmdb_votes": 1025,
       "ratings": {
         "imdb": 73.0,
         "metacritic": 55.0,
@@ -1013,7 +1017,7 @@
         "Thriller"
       ],
       "is_biopic": false,
-      "tmdb_votes": 7211,
+      "tmdb_votes": 7235,
       "ratings": {
         "imdb": 78.0,
         "metacritic": 77.0,
@@ -1052,7 +1056,7 @@
         "Adventure"
       ],
       "is_biopic": false,
-      "tmdb_votes": 80,
+      "tmdb_votes": 89,
       "ratings": {
         "imdb": 72.0,
         "tomatoes": 80.0,
@@ -1084,7 +1088,7 @@
         "Action"
       ],
       "is_biopic": false,
-      "tmdb_votes": 1183,
+      "tmdb_votes": 1193,
       "ratings": {
         "imdb": 65.0,
         "metacritic": 67.0,
@@ -1123,7 +1127,7 @@
         "Crime"
       ],
       "is_biopic": false,
-      "tmdb_votes": 498,
+      "tmdb_votes": 507,
       "ratings": {
         "imdb": 75.0,
         "tomatoes": 80.0,
@@ -1146,49 +1150,6 @@
       "info_url": "https://www.themoviedb.org/movie/1623160"
     },
     {
-      "title": "Masters of the Universe",
-      "year": "2026",
-      "release_date": "2026-12-08",
-      "genres": [
-        "Action",
-        "Fantasy",
-        "Science Fiction"
-      ],
-      "is_biopic": false,
-      "tmdb_votes": 2486,
-      "ratings": {
-        "imdb": 64.0,
-        "metacritic": 52.0,
-        "tomatoes": 67.0,
-        "popcorn": 85.0,
-        "letterboxd": 60.0
-      },
-      "score": {
-        "base_score": 67.9,
-        "raw_adjustment": 16.0,
-        "adjustment": 12.0,
-        "adjustments": [
-          {
-            "label": "Fantasy",
-            "delta": 8.0
-          },
-          {
-            "label": "Science Fiction",
-            "delta": 8.0
-          }
-        ],
-        "total_score": 79.9,
-        "sources_used": [
-          "tomatoes",
-          "popcorn",
-          "letterboxd",
-          "metacritic",
-          "imdb"
-        ]
-      },
-      "info_url": "https://www.themoviedb.org/movie/454639"
-    },
-    {
       "title": "Heart of the Beast",
       "year": "2026",
       "release_date": "2026-11-10",
@@ -1197,7 +1158,7 @@
         "Thriller"
       ],
       "is_biopic": false,
-      "tmdb_votes": 1684,
+      "tmdb_votes": 1699,
       "ratings": {
         "imdb": 70.0,
         "metacritic": 66.0,
@@ -1231,16 +1192,16 @@
         "Science Fiction"
       ],
       "is_biopic": false,
-      "tmdb_votes": 1386,
+      "tmdb_votes": 1404,
       "ratings": {
         "imdb": 73.0,
         "metacritic": 58.0,
         "tomatoes": 77.0,
-        "popcorn": 94.0,
+        "popcorn": 93.0,
         "letterboxd": 74.0
       },
       "score": {
-        "base_score": 77.5,
+        "base_score": 77.3,
         "raw_adjustment": 2.0,
         "adjustment": 2.0,
         "adjustments": [
@@ -1253,7 +1214,7 @@
             "delta": 8.0
           }
         ],
-        "total_score": 79.5,
+        "total_score": 79.3,
         "sources_used": [
           "tomatoes",
           "popcorn",
@@ -1273,7 +1234,7 @@
         "History"
       ],
       "is_biopic": true,
-      "tmdb_votes": 401,
+      "tmdb_votes": 427,
       "ratings": {
         "imdb": 81.0,
         "metacritic": 68.0,
@@ -1311,7 +1272,7 @@
         "Thriller"
       ],
       "is_biopic": false,
-      "tmdb_votes": 4340,
+      "tmdb_votes": 4353,
       "ratings": {
         "imdb": 63.0,
         "metacritic": 74.0,
@@ -1350,7 +1311,7 @@
         "Romance"
       ],
       "is_biopic": false,
-      "tmdb_votes": 1241,
+      "tmdb_votes": 1247,
       "ratings": {
         "imdb": 73.0,
         "metacritic": 82.0,
@@ -1391,16 +1352,16 @@
         "Fantasy"
       ],
       "is_biopic": false,
-      "tmdb_votes": 284,
+      "tmdb_votes": 285,
       "ratings": {
         "imdb": 67.0,
         "metacritic": 55.0,
         "tomatoes": 77.0,
-        "popcorn": 75.0,
+        "popcorn": 74.0,
         "letterboxd": 66.0
       },
       "score": {
-        "base_score": 70.5,
+        "base_score": 70.3,
         "raw_adjustment": 8.0,
         "adjustment": 8.0,
         "adjustments": [
@@ -1409,7 +1370,7 @@
             "delta": 8.0
           }
         ],
-        "total_score": 78.5,
+        "total_score": 78.3,
         "sources_used": [
           "tomatoes",
           "popcorn",
@@ -1432,7 +1393,7 @@
         "Comedy"
       ],
       "is_biopic": false,
-      "tmdb_votes": 151,
+      "tmdb_votes": 153,
       "ratings": {
         "imdb": 66.0,
         "metacritic": 57.0,
@@ -1471,7 +1432,7 @@
         "Crime"
       ],
       "is_biopic": false,
-      "tmdb_votes": 664,
+      "tmdb_votes": 674,
       "ratings": {
         "imdb": 68.0,
         "metacritic": 68.0,
@@ -1504,7 +1465,7 @@
         "Crime"
       ],
       "is_biopic": false,
-      "tmdb_votes": 553,
+      "tmdb_votes": 586,
       "ratings": {
         "imdb": 73.0,
         "metacritic": 68.0,
@@ -1538,7 +1499,7 @@
         "Thriller"
       ],
       "is_biopic": false,
-      "tmdb_votes": 231,
+      "tmdb_votes": 239,
       "ratings": {
         "imdb": 67.0,
         "metacritic": 81.0,
@@ -1570,20 +1531,20 @@
         "Drama"
       ],
       "is_biopic": false,
-      "tmdb_votes": 114,
+      "tmdb_votes": 117,
       "ratings": {
         "imdb": 68.0,
         "metacritic": 57.0,
         "tomatoes": 91.0,
-        "popcorn": 81.0,
+        "popcorn": 82.0,
         "letterboxd": 62.0
       },
       "score": {
-        "base_score": 76.8,
+        "base_score": 77.0,
         "raw_adjustment": 0.0,
         "adjustment": 0.0,
         "adjustments": [],
-        "total_score": 76.8,
+        "total_score": 77.0,
         "sources_used": [
           "tomatoes",
           "popcorn",
@@ -1603,7 +1564,7 @@
         "Thriller"
       ],
       "is_biopic": false,
-      "tmdb_votes": 3532,
+      "tmdb_votes": 3541,
       "ratings": {
         "imdb": 67.0,
         "metacritic": 65.0,
@@ -1636,7 +1597,7 @@
         "Comedy"
       ],
       "is_biopic": false,
-      "tmdb_votes": 497,
+      "tmdb_votes": 530,
       "ratings": {
         "imdb": 71.0,
         "metacritic": 46.0,
@@ -1675,7 +1636,7 @@
         "Thriller"
       ],
       "is_biopic": false,
-      "tmdb_votes": 1028,
+      "tmdb_votes": 1035,
       "ratings": {
         "imdb": 62.0,
         "metacritic": 55.0,
@@ -1700,43 +1661,6 @@
       "info_url": "https://www.themoviedb.org/movie/1377237"
     },
     {
-      "title": "Werwulf",
-      "year": "2026",
-      "release_date": "2026-12-25",
-      "genres": [
-        "Horror"
-      ],
-      "is_biopic": false,
-      "tmdb_votes": 59,
-      "ratings": {
-        "imdb": 75.0,
-        "metacritic": 67.0,
-        "tomatoes": 78.0,
-        "popcorn": 75.0,
-        "letterboxd": 76.0
-      },
-      "score": {
-        "base_score": 75.0,
-        "raw_adjustment": -6.0,
-        "adjustment": -6.0,
-        "adjustments": [
-          {
-            "label": "Horror",
-            "delta": -6.0
-          }
-        ],
-        "total_score": 69.0,
-        "sources_used": [
-          "tomatoes",
-          "popcorn",
-          "letterboxd",
-          "metacritic",
-          "imdb"
-        ]
-      },
-      "info_url": "https://www.themoviedb.org/movie/1421903"
-    },
-    {
       "title": "The Cat in the Hat",
       "year": "2026",
       "release_date": "2026-11-06",
@@ -1748,7 +1672,7 @@
         "Comedy"
       ],
       "is_biopic": false,
-      "tmdb_votes": 101,
+      "tmdb_votes": 105,
       "ratings": {
         "imdb": 63.0,
         "metacritic": 45.0,
@@ -1778,25 +1702,23 @@
       "info_url": "https://www.themoviedb.org/movie/1117898"
     },
     {
-      "title": "Whalefall",
+      "title": "Werwulf",
       "year": "2026",
-      "release_date": "2026-10-16",
+      "release_date": "2026-12-25",
       "genres": [
-        "Thriller",
-        "Drama",
         "Horror"
       ],
       "is_biopic": false,
-      "tmdb_votes": 591,
+      "tmdb_votes": 68,
       "ratings": {
-        "imdb": 63.0,
-        "metacritic": 59.0,
-        "tomatoes": 75.0,
-        "popcorn": 80.0,
-        "letterboxd": 64.0
+        "imdb": 75.0,
+        "metacritic": 67.0,
+        "tomatoes": 77.0,
+        "popcorn": 75.0,
+        "letterboxd": 76.0
       },
       "score": {
-        "base_score": 71.0,
+        "base_score": 74.7,
         "raw_adjustment": -6.0,
         "adjustment": -6.0,
         "adjustments": [
@@ -1805,7 +1727,7 @@
             "delta": -6.0
           }
         ],
-        "total_score": 65.0,
+        "total_score": 68.7,
         "sources_used": [
           "tomatoes",
           "popcorn",
@@ -1814,7 +1736,7 @@
           "imdb"
         ]
       },
-      "info_url": "https://www.themoviedb.org/movie/1255833"
+      "info_url": "https://www.themoviedb.org/movie/1421903"
     },
     {
       "title": "The Super Mario Galaxy Movie",
@@ -1828,7 +1750,7 @@
         "Animation"
       ],
       "is_biopic": false,
-      "tmdb_votes": 4119,
+      "tmdb_votes": 4125,
       "ratings": {
         "imdb": 62.0,
         "metacritic": 37.0,
@@ -1866,7 +1788,7 @@
         "Drama"
       ],
       "is_biopic": false,
-      "tmdb_votes": 703,
+      "tmdb_votes": 731,
       "ratings": {
         "imdb": 74.0,
         "metacritic": 46.0,
@@ -1899,7 +1821,7 @@
         "Fantasy"
       ],
       "is_biopic": false,
-      "tmdb_votes": 787,
+      "tmdb_votes": 793,
       "ratings": {
         "imdb": 58.0,
         "metacritic": 43.0,
@@ -1938,7 +1860,7 @@
         "Adventure"
       ],
       "is_biopic": false,
-      "tmdb_votes": 1729,
+      "tmdb_votes": 1793,
       "ratings": {
         "imdb": 66.0,
         "tomatoes": 39.0,
@@ -1978,7 +1900,7 @@
         "Action"
       ],
       "is_biopic": false,
-      "tmdb_votes": 145,
+      "tmdb_votes": 165,
       "ratings": {
         "imdb": 62.0,
         "metacritic": 41.0,
@@ -2017,7 +1939,7 @@
         "Science Fiction"
       ],
       "is_biopic": false,
-      "tmdb_votes": 1394,
+      "tmdb_votes": 1404,
       "ratings": {
         "imdb": 62.0,
         "metacritic": 49.0,
@@ -2057,7 +1979,7 @@
         "Adventure"
       ],
       "is_biopic": false,
-      "tmdb_votes": 1150,
+      "tmdb_votes": 1155,
       "ratings": {
         "imdb": 58.0,
         "metacritic": 42.0,
@@ -2095,7 +2017,7 @@
         "Comedy"
       ],
       "is_biopic": false,
-      "tmdb_votes": 371,
+      "tmdb_votes": 372,
       "ratings": {
         "imdb": 61.0,
         "metacritic": 55.0,
@@ -2133,7 +2055,7 @@
         "Thriller"
       ],
       "is_biopic": false,
-      "tmdb_votes": 1274,
+      "tmdb_votes": 1287,
       "ratings": {
         "imdb": 58.0,
         "metacritic": 52.0,
@@ -2158,35 +2080,45 @@
       "info_url": "https://www.themoviedb.org/movie/1288445"
     },
     {
-      "title": "A Dog's Perfect Christmas",
+      "title": "The Angry Birds Movie 3",
       "year": "2026",
-      "release_date": "2026-11-04",
+      "release_date": "2026-12-23",
       "genres": [
+        "Animation",
+        "Adventure",
         "Comedy",
-        "Drama"
+        "Family",
+        "Science Fiction"
       ],
       "is_biopic": false,
-      "tmdb_votes": 172,
+      "tmdb_votes": 24,
       "ratings": {
-        "imdb": 64.0,
-        "tomatoes": 38.0,
-        "popcorn": 87.0,
-        "letterboxd": 54.0
+        "imdb": 55.0,
+        "metacritic": 43.0,
+        "tomatoes": 28.0,
+        "popcorn": 82.0,
+        "letterboxd": 50.0
       },
       "score": {
-        "base_score": 58.3,
-        "raw_adjustment": 0.0,
-        "adjustment": 0.0,
-        "adjustments": [],
-        "total_score": 58.3,
+        "base_score": 49.8,
+        "raw_adjustment": 8.0,
+        "adjustment": 8.0,
+        "adjustments": [
+          {
+            "label": "Science Fiction",
+            "delta": 8.0
+          }
+        ],
+        "total_score": 57.8,
         "sources_used": [
           "tomatoes",
           "popcorn",
           "letterboxd",
+          "metacritic",
           "imdb"
         ]
       },
-      "info_url": "https://www.themoviedb.org/movie/1570488"
+      "info_url": "https://www.themoviedb.org/movie/1300926"
     },
     {
       "title": "Ghost Soldier",
@@ -2194,11 +2126,10 @@
       "release_date": "2026-11-11",
       "genres": [
         "Action",
-        "Thriller",
-        "War"
+        "Thriller"
       ],
       "is_biopic": false,
-      "tmdb_votes": 210,
+      "tmdb_votes": 221,
       "ratings": {
         "imdb": 60.0,
         "metacritic": 41.0,
@@ -2230,7 +2161,7 @@
         "Thriller"
       ],
       "is_biopic": false,
-      "tmdb_votes": 1010,
+      "tmdb_votes": 1017,
       "ratings": {
         "imdb": 52.0,
         "metacritic": 54.0,
@@ -2263,7 +2194,7 @@
         "Thriller"
       ],
       "is_biopic": false,
-      "tmdb_votes": 1220,
+      "tmdb_votes": 1224,
       "ratings": {
         "imdb": 60.0,
         "metacritic": 47.0,
@@ -2291,6 +2222,39 @@
         ]
       },
       "info_url": "https://www.themoviedb.org/movie/1291595"
+    },
+    {
+      "title": "The Mongoose",
+      "year": "2026",
+      "release_date": "2026-10-30",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "is_biopic": false,
+      "tmdb_votes": 368,
+      "ratings": {
+        "imdb": 50.0,
+        "metacritic": 49.0,
+        "tomatoes": 35.0,
+        "popcorn": 79.0,
+        "letterboxd": 44.0
+      },
+      "score": {
+        "base_score": 51.0,
+        "raw_adjustment": 0.0,
+        "adjustment": 0.0,
+        "adjustments": [],
+        "total_score": 51.0,
+        "sources_used": [
+          "tomatoes",
+          "popcorn",
+          "letterboxd",
+          "metacritic",
+          "imdb"
+        ]
+      },
+      "info_url": "https://www.themoviedb.org/movie/1294189"
     },
     {
       "title": "Recep Ivedik 8 | Part 1: On Tab",
@@ -2327,7 +2291,7 @@
         "Thriller"
       ],
       "is_biopic": false,
-      "tmdb_votes": 1017,
+      "tmdb_votes": 1032,
       "ratings": {
         "imdb": 60.0,
         "metacritic": 44.0,
@@ -2360,16 +2324,16 @@
         "Romance"
       ],
       "is_biopic": false,
-      "tmdb_votes": 243,
+      "tmdb_votes": 256,
       "ratings": {
-        "imdb": 63.0,
+        "imdb": 62.0,
         "metacritic": 40.0,
         "tomatoes": 36.0,
         "popcorn": 85.0,
         "letterboxd": 60.0
       },
       "score": {
-        "base_score": 55.1,
+        "base_score": 55.0,
         "raw_adjustment": -8.0,
         "adjustment": -8.0,
         "adjustments": [
@@ -2378,7 +2342,7 @@
             "delta": -8.0
           }
         ],
-        "total_score": 47.1,
+        "total_score": 47.0,
         "sources_used": [
           "tomatoes",
           "popcorn",
@@ -2400,7 +2364,7 @@
         "Fantasy"
       ],
       "is_biopic": false,
-      "tmdb_votes": 607,
+      "tmdb_votes": 618,
       "ratings": {
         "imdb": 56.0,
         "metacritic": 38.0,
@@ -2440,17 +2404,17 @@
       "is_biopic": false,
       "tmdb_votes": 21,
       "ratings": {
-        "imdb": 61.0,
+        "imdb": 60.0,
         "tomatoes": 27.0,
         "popcorn": 62.0,
         "letterboxd": 46.0
       },
       "score": {
-        "base_score": 44.6,
+        "base_score": 44.5,
         "raw_adjustment": 0.0,
         "adjustment": 0.0,
         "adjustments": [],
-        "total_score": 44.6,
+        "total_score": 44.5,
         "sources_used": [
           "tomatoes",
           "popcorn",
@@ -2469,7 +2433,7 @@
         "Thriller"
       ],
       "is_biopic": false,
-      "tmdb_votes": 131,
+      "tmdb_votes": 142,
       "ratings": {
         "imdb": 48.0,
         "metacritic": 37.0,
@@ -2501,20 +2465,20 @@
         "Comedy"
       ],
       "is_biopic": false,
-      "tmdb_votes": 321,
+      "tmdb_votes": 328,
       "ratings": {
         "imdb": 57.0,
         "metacritic": 33.0,
-        "tomatoes": 33.0,
-        "popcorn": 45.0,
+        "tomatoes": 35.0,
+        "popcorn": 46.0,
         "letterboxd": 48.0
       },
       "score": {
-        "base_score": 40.6,
+        "base_score": 41.6,
         "raw_adjustment": 0.0,
         "adjustment": 0.0,
         "adjustments": [],
-        "total_score": 40.6,
+        "total_score": 41.6,
         "sources_used": [
           "tomatoes",
           "popcorn",
@@ -2533,7 +2497,7 @@
         "Horror"
       ],
       "is_biopic": false,
-      "tmdb_votes": 844,
+      "tmdb_votes": 850,
       "ratings": {
         "imdb": 53.0,
         "metacritic": 39.0,

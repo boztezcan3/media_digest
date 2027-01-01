@@ -1,0 +1,491 @@
+{
+  "as_of": "2027-01-01",
+  "file": "2027-01-01",
+  "custom_date": false,
+  "label": "January 1, 2027",
+  "window_start": "2026-10-01",
+  "window_end": "2026-12-31",
+  "window_label": "Oct 1, 2026 to Dec 31, 2026",
+  "items": [
+    {
+      "title": "Wildwood",
+      "year": "2026",
+      "score": 100.0,
+      "genres": [
+        "Animation",
+        "Fantasy",
+        "Adventure"
+      ],
+      "info_url": "https://www.themoviedb.org/movie/791523",
+      "nyt": {
+        "url": "https://www.nytimes.com/search?query=Wildwood+2026+review&sections=Movies",
+        "label": "Search NYT",
+        "is_direct": false
+      },
+      "videos": [
+        {
+          "video_id": "LDfVcXYAT8U",
+          "title": "Is Wildwood Laika&#39;s Masterpiece?",
+          "channel_id": "UC5UYMeKfZbFYnLHzoTJB1xA",
+          "channel": "Schaffrillas Productions",
+          "is_subscribed": false,
+          "view_count": 749036,
+          "duration_seconds": 597,
+          "url": "https://www.youtube.com/watch?v=LDfVcXYAT8U"
+        },
+        {
+          "video_id": "Wgf-TUeczcc",
+          "title": "Wildwood - Movie Review",
+          "channel_id": "UC7v3-2K1N84V67IF-WTRG-Q",
+          "channel": "Jeremy Jahns",
+          "is_subscribed": false,
+          "view_count": 649336,
+          "duration_seconds": 281,
+          "url": "https://www.youtube.com/watch?v=Wgf-TUeczcc"
+        },
+        {
+          "video_id": "JQZ51ojLa1g",
+          "title": "Why Laika\u2019s Wildwood Should Terrify Hollywood",
+          "channel_id": "UC3KcVLryunEQuMfF9VbhOSQ",
+          "channel": "Miguel Munuera",
+          "is_subscribed": false,
+          "view_count": 293924,
+          "duration_seconds": 1236,
+          "url": "https://www.youtube.com/watch?v=JQZ51ojLa1g"
+        }
+      ]
+    },
+    {
+      "title": "The Odyssey",
+      "year": "2026",
+      "score": 99.3,
+      "genres": [
+        "Adventure",
+        "Action",
+        "Fantasy"
+      ],
+      "info_url": "https://www.themoviedb.org/movie/1368337",
+      "nyt": {
+        "url": "https://www.nytimes.com/search?query=The+Odyssey+2026+review&sections=Movies",
+        "label": "Search NYT",
+        "is_direct": false
+      },
+      "videos": [
+        {
+          "video_id": "DsiIjXHq010",
+          "title": "Does The Odyssey Have Bad Editing?",
+          "channel_id": "UCUyvQV2JsICeLZP4c_h40kA",
+          "channel": "Thomas Flight",
+          "is_subscribed": true,
+          "view_count": 853414,
+          "duration_seconds": 1371,
+          "url": "https://www.youtube.com/watch?v=DsiIjXHq010"
+        },
+        {
+          "video_id": "O9yOIQL9t04",
+          "title": "The Odyssey - Cosmonaut Quickie",
+          "channel_id": "UCqTYHSnBUXZamsVcOlQf-fg",
+          "channel": "The Cosmonaut Variety Hour",
+          "is_subscribed": true,
+          "view_count": 506510,
+          "duration_seconds": 437,
+          "url": "https://www.youtube.com/watch?v=O9yOIQL9t04"
+        },
+        {
+          "video_id": "b_W0z6hZlrI",
+          "title": "The Odyssey - A Disastrous Triumph",
+          "channel_id": "UCSJPFQdZwrOutnmSFYtbstA",
+          "channel": "The Critical Drinker",
+          "is_subscribed": false,
+          "view_count": 2502405,
+          "duration_seconds": 727,
+          "url": "https://www.youtube.com/watch?v=b_W0z6hZlrI"
+        }
+      ]
+    },
+    {
+      "title": "Project Hail Mary",
+      "year": "2026",
+      "score": 97.7,
+      "genres": [
+        "Science Fiction",
+        "Adventure",
+        "Comedy"
+      ],
+      "info_url": "https://www.themoviedb.org/movie/687163",
+      "nyt": {
+        "url": "https://www.nytimes.com/search?query=Project+Hail+Mary+2026+review&sections=Movies",
+        "label": "Search NYT",
+        "is_direct": false
+      },
+      "videos": [
+        {
+          "video_id": "QN3Tu5BSHVE",
+          "title": "Project Hail Mary is Delicious Hope-core",
+          "channel_id": "UCqTYHSnBUXZamsVcOlQf-fg",
+          "channel": "The Cosmonaut Variety Hour",
+          "is_subscribed": true,
+          "view_count": 381736,
+          "duration_seconds": 435,
+          "url": "https://www.youtube.com/watch?v=QN3Tu5BSHVE"
+        },
+        {
+          "video_id": "8JLe4RPyJL0",
+          "title": "Project Hail Mary Book VS Movie MEGASUMMARY",
+          "channel_id": "UCw--xPGVVxYzRsWyV1nFqgg",
+          "channel": "Daniel Greene",
+          "is_subscribed": true,
+          "view_count": 96393,
+          "duration_seconds": 8752,
+          "url": "https://www.youtube.com/watch?v=8JLe4RPyJL0"
+        },
+        {
+          "video_id": "ePgkTHoSwsA",
+          "title": "Lord & Miller Break Down Their Best Shots From The Lego Movie, Project Hail Mary and More",
+          "channel_id": "UCVtL1edhT8qqY-j2JIndMzg",
+          "channel": "CineFix",
+          "is_subscribed": true,
+          "view_count": 78505,
+          "duration_seconds": 810,
+          "url": "https://www.youtube.com/watch?v=ePgkTHoSwsA"
+        }
+      ]
+    },
+    {
+      "title": "Forgotten Island",
+      "year": "2026",
+      "score": 94.2,
+      "genres": [
+        "Animation",
+        "Fantasy",
+        "Adventure",
+        "Family",
+        "Comedy"
+      ],
+      "info_url": "https://www.themoviedb.org/movie/1465063",
+      "nyt": {
+        "url": "https://www.nytimes.com/search?query=Forgotten+Island+2026+review&sections=Movies",
+        "label": "Search NYT",
+        "is_direct": false
+      },
+      "videos": [
+        {
+          "video_id": "B5tA1rMJ0HM",
+          "title": "DreamWorks Already Forgot about Forgotten Island",
+          "channel_id": "UCbASvEDWI7thFWz548yP68w",
+          "channel": "Darzii",
+          "is_subscribed": false,
+          "view_count": 664327,
+          "duration_seconds": 1362,
+          "url": "https://www.youtube.com/watch?v=B5tA1rMJ0HM"
+        },
+        {
+          "video_id": "md9W-MEbJQQ",
+          "title": "Forgotten Island and Primetime - Double Review",
+          "channel_id": "UC5UYMeKfZbFYnLHzoTJB1xA",
+          "channel": "Schaffrillas Productions",
+          "is_subscribed": false,
+          "view_count": 654093,
+          "duration_seconds": 659,
+          "url": "https://www.youtube.com/watch?v=md9W-MEbJQQ"
+        },
+        {
+          "video_id": "YlaXibfyQnE",
+          "title": "Forgotten Island - Movie Review",
+          "channel_id": "UCCqEeDAUf4Mg0GgEN658tkA",
+          "channel": "Chris Stuckmann",
+          "is_subscribed": false,
+          "view_count": 151405,
+          "duration_seconds": 297,
+          "url": "https://www.youtube.com/watch?v=YlaXibfyQnE"
+        }
+      ]
+    },
+    {
+      "title": "Spider-Man: Brand New Day",
+      "year": "2026",
+      "score": 93.5,
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "info_url": "https://www.themoviedb.org/movie/969681",
+      "nyt": {
+        "url": "https://www.nytimes.com/search?query=Spider-Man%3A+Brand+New+Day+2026+review&sections=Movies",
+        "label": "Search NYT",
+        "is_direct": false
+      },
+      "videos": [
+        {
+          "video_id": "B3GKKmZRrEU",
+          "title": "Spider-Man: Brand New Day - Cosmonaut Quickie",
+          "channel_id": "UCqTYHSnBUXZamsVcOlQf-fg",
+          "channel": "The Cosmonaut Variety Hour",
+          "is_subscribed": true,
+          "view_count": 924424,
+          "duration_seconds": 660,
+          "url": "https://www.youtube.com/watch?v=B3GKKmZRrEU"
+        },
+        {
+          "video_id": "nUNX2NSa2c8",
+          "title": "Is Spider-Man Brand New Day Any Good",
+          "channel_id": "UCq6VFHwMzcMXbuKyG7SQYIg",
+          "channel": "penguinz0",
+          "is_subscribed": false,
+          "view_count": 2940439,
+          "duration_seconds": 927,
+          "url": "https://www.youtube.com/watch?v=nUNX2NSa2c8"
+        },
+        {
+          "video_id": "52zdNZ-eJfk",
+          "title": "SPIDER-MAN: BRAND NEW DAY (2026) MOVIE REACTION \u2013 THIS WAS IT! \u2013 FIRST TIME WATCHING \u2013 REVIEW",
+          "channel_id": "UCiCUz1bHid4H9mu6g2IOjXg",
+          "channel": "The Media Knights",
+          "is_subscribed": false,
+          "view_count": 2283743,
+          "duration_seconds": 7767,
+          "url": "https://www.youtube.com/watch?v=52zdNZ-eJfk"
+        }
+      ]
+    },
+    {
+      "title": "Ray Gunn",
+      "year": "2026",
+      "score": 93.0,
+      "genres": [
+        "Animation",
+        "Science Fiction",
+        "Crime",
+        "Mystery"
+      ],
+      "info_url": "https://www.themoviedb.org/movie/940009",
+      "nyt": {
+        "url": "https://www.nytimes.com/search?query=Ray+Gunn+2026+review&sections=Movies",
+        "label": "Search NYT",
+        "is_direct": false
+      },
+      "videos": [
+        {
+          "video_id": "BeuoP5fjcO8",
+          "title": "Ray Gunn Is Really Good",
+          "channel_id": "UCbUwR0r6R7hXCx205DCg2Ww",
+          "channel": "Lessons in Internet Culture",
+          "is_subscribed": false,
+          "view_count": 1887160,
+          "duration_seconds": 143,
+          "url": "https://www.youtube.com/watch?v=BeuoP5fjcO8"
+        },
+        {
+          "video_id": "A-3zNAFIqac",
+          "title": "Ray Gunn - Is It Good or Nah?",
+          "channel_id": "UC5UYMeKfZbFYnLHzoTJB1xA",
+          "channel": "Schaffrillas Productions",
+          "is_subscribed": false,
+          "view_count": 550903,
+          "duration_seconds": 738,
+          "url": "https://www.youtube.com/watch?v=A-3zNAFIqac"
+        },
+        {
+          "video_id": "s_dLumNGP-k",
+          "title": "Ray Gunn Is Unlike Anything I&#39;ve EVER Seen",
+          "channel_id": "UC8VxZatYrDTM-z17dEZdFuw",
+          "channel": "Film Fanatic",
+          "is_subscribed": false,
+          "view_count": 243496,
+          "duration_seconds": 326,
+          "url": "https://www.youtube.com/watch?v=s_dLumNGP-k"
+        }
+      ]
+    },
+    {
+      "title": "Once Upon a Time in the Middle East",
+      "year": "2026",
+      "score": 92.0,
+      "genres": [
+        "Drama",
+        "War"
+      ],
+      "info_url": "https://www.themoviedb.org/movie/1391021",
+      "nyt": {
+        "url": "https://www.nytimes.com/search?query=Once+Upon+a+Time+in+the+Middle+East+2026+review&sections=Movies",
+        "label": "Search NYT",
+        "is_direct": false
+      },
+      "videos": [
+        {
+          "video_id": "6yroea99Ehc",
+          "title": "Once Upon a Time in the Middle East: Movie Review",
+          "channel_id": "UCgxUHY5_IM2DVtAf6_9oDbA",
+          "channel": "Andre in China",
+          "is_subscribed": false,
+          "view_count": 70635,
+          "duration_seconds": 264,
+          "url": "https://www.youtube.com/watch?v=6yroea99Ehc"
+        },
+        {
+          "video_id": "zkhQlFRn4Fw",
+          "title": "What Once Upon a Time in the Middle East Gets Right",
+          "channel_id": "UCUidvKzEgIUj0gtjaDzb8qQ",
+          "channel": "Pastor Ali Feizi",
+          "is_subscribed": false,
+          "view_count": 46031,
+          "duration_seconds": 975,
+          "url": "https://www.youtube.com/watch?v=zkhQlFRn4Fw"
+        },
+        {
+          "video_id": "h9xZfQe9PrY",
+          "title": "China&#39;s New Iraq War Blockbuster - ONCE UPON A TIME IN THE MIDDLE EAST Movie Review",
+          "channel_id": "UC8j6Y4r0JT_7Lr16Y_9Bofw",
+          "channel": "Debbie Sanna",
+          "is_subscribed": false,
+          "view_count": 40656,
+          "duration_seconds": 753,
+          "url": "https://www.youtube.com/watch?v=h9xZfQe9PrY"
+        }
+      ]
+    },
+    {
+      "title": "Club Kid",
+      "year": "2026",
+      "score": 91.5,
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "info_url": "https://www.themoviedb.org/movie/1585239",
+      "nyt": {
+        "url": "https://www.nytimes.com/2026/12/31/movies/2026-best-movies-readers-you-can-see-everything-michael.html",
+        "label": "NYT",
+        "is_direct": true
+      },
+      "videos": [
+        {
+          "video_id": "UE-qDxUPtCE",
+          "title": "CLUB KID Movie Review **SPOILER ALERT**",
+          "channel_id": "UChVV6ezEYnPv9XaLZtUlZdw",
+          "channel": "Fish Jelly Film Reviews",
+          "is_subscribed": false,
+          "view_count": 26399,
+          "duration_seconds": 837,
+          "url": "https://www.youtube.com/watch?v=UE-qDxUPtCE"
+        },
+        {
+          "video_id": "VxtAh3gnST0",
+          "title": "CLUB KID Movie Review | Jordan Firstman | Cara Delevingne | A24",
+          "channel_id": "UCPobrqqzq3qH3P40t49rcJg",
+          "channel": "Breakfast All Day movie reviews",
+          "is_subscribed": false,
+          "view_count": 18765,
+          "duration_seconds": 549,
+          "url": "https://www.youtube.com/watch?v=VxtAh3gnST0"
+        },
+        {
+          "video_id": "3Nk6RQPa1wY",
+          "title": "Club Kid - Movie Review",
+          "channel_id": "UC5Y1oyhPTlUq-DV82ElYzCw",
+          "channel": "The Oscar Expert",
+          "is_subscribed": false,
+          "view_count": 14022,
+          "duration_seconds": 311,
+          "url": "https://www.youtube.com/watch?v=3Nk6RQPa1wY"
+        }
+      ]
+    },
+    {
+      "title": "Scene",
+      "year": "2026",
+      "score": 91.1,
+      "genres": [
+        "Comedy",
+        "Thriller"
+      ],
+      "info_url": "https://www.themoviedb.org/movie/1402181",
+      "nyt": {
+        "url": "https://www.nytimes.com/search?query=Scene+2026+review&sections=Movies",
+        "label": "Search NYT",
+        "is_direct": false
+      },
+      "videos": [
+        {
+          "video_id": "8UQ9wBfk4_Q",
+          "title": "Independence Day: The Last of the Handmade Blockbusters | Art of the Scene",
+          "channel_id": "UCVtL1edhT8qqY-j2JIndMzg",
+          "channel": "CineFix",
+          "is_subscribed": true,
+          "view_count": 34533,
+          "duration_seconds": 1636,
+          "url": "https://www.youtube.com/watch?v=8UQ9wBfk4_Q"
+        },
+        {
+          "video_id": "NSjMo2rUUVA",
+          "title": "Scene Movie Review | Yogi Bolta Hai",
+          "channel_id": "UCIihexFQucy1Sm7V7yvL_mA",
+          "channel": "YOGI BOLTA HAI",
+          "is_subscribed": false,
+          "view_count": 1769657,
+          "duration_seconds": 224,
+          "url": "https://www.youtube.com/watch?v=NSjMo2rUUVA"
+        },
+        {
+          "video_id": "F5c4crSaf2w",
+          "title": "Scene Ott REVIEW | Deeksha Sharma",
+          "channel_id": "UCeiAKuJGZrIjYvaq0nMwbJg",
+          "channel": "Filmi Indian",
+          "is_subscribed": false,
+          "view_count": 1318303,
+          "duration_seconds": 259,
+          "url": "https://www.youtube.com/watch?v=F5c4crSaf2w"
+        }
+      ]
+    },
+    {
+      "title": "Godzilla Minus Zero",
+      "year": "2026",
+      "score": 88.5,
+      "genres": [
+        "Science Fiction",
+        "Horror",
+        "Action"
+      ],
+      "info_url": "https://www.themoviedb.org/movie/1381071",
+      "nyt": {
+        "url": "https://www.nytimes.com/search?query=Godzilla+Minus+Zero+2026+review&sections=Movies",
+        "label": "Search NYT",
+        "is_direct": false
+      },
+      "videos": [
+        {
+          "video_id": "kbcsnwral30",
+          "title": "My Thoughts on Godzilla Minus Zero",
+          "channel_id": "UCq6VFHwMzcMXbuKyG7SQYIg",
+          "channel": "penguinz0",
+          "is_subscribed": false,
+          "view_count": 1690395,
+          "duration_seconds": 729,
+          "url": "https://www.youtube.com/watch?v=kbcsnwral30"
+        },
+        {
+          "video_id": "B7pP5NOag50",
+          "title": "Godzilla Minus Zero - Monster Hit Or Epic Bomb?",
+          "channel_id": "UCSJPFQdZwrOutnmSFYtbstA",
+          "channel": "The Critical Drinker",
+          "is_subscribed": false,
+          "view_count": 1316671,
+          "duration_seconds": 353,
+          "url": "https://www.youtube.com/watch?v=B7pP5NOag50"
+        },
+        {
+          "video_id": "Tup5hOmaTcI",
+          "title": "Godzilla Minus Zero - Movie Review",
+          "channel_id": "UC7v3-2K1N84V67IF-WTRG-Q",
+          "channel": "Jeremy Jahns",
+          "is_subscribed": false,
+          "view_count": 838351,
+          "duration_seconds": 397,
+          "url": "https://www.youtube.com/watch?v=Tup5hOmaTcI"
+        }
+      ]
+    }
+  ]
+}
