@@ -1,0 +1,477 @@
+{
+  "as_of": "2026-10-01",
+  "file": "2026-10-01",
+  "custom_date": true,
+  "label": "October 1, 2026",
+  "window_start": "2026-07-01",
+  "window_end": "2026-09-30",
+  "window_label": "Jul 1, 2026 to Sep 30, 2026",
+  "items": [
+    {
+      "title": "The Odyssey",
+      "year": "2026",
+      "score": 99.3,
+      "genres": [
+        "Adventure",
+        "Action",
+        "Fantasy"
+      ],
+      "info_url": "https://www.themoviedb.org/movie/1368337",
+      "nyt": {
+        "url": "https://www.nytimes.com/search?query=The+Odyssey+2026+review&sections=Movies",
+        "label": "Search NYT",
+        "is_direct": false
+      },
+      "videos": [
+        {
+          "video_id": "DsiIjXHq010",
+          "title": "Does The Odyssey Have Bad Editing?",
+          "channel_id": "UCUyvQV2JsICeLZP4c_h40kA",
+          "channel": "Thomas Flight",
+          "is_subscribed": true,
+          "view_count": 854896,
+          "duration_seconds": 1371,
+          "url": "https://www.youtube.com/watch?v=DsiIjXHq010"
+        },
+        {
+          "video_id": "O9yOIQL9t04",
+          "title": "The Odyssey - Cosmonaut Quickie",
+          "channel_id": "UCqTYHSnBUXZamsVcOlQf-fg",
+          "channel": "The Cosmonaut Variety Hour",
+          "is_subscribed": true,
+          "view_count": 506625,
+          "duration_seconds": 437,
+          "url": "https://www.youtube.com/watch?v=O9yOIQL9t04"
+        },
+        {
+          "video_id": "b_W0z6hZlrI",
+          "title": "The Odyssey - A Disastrous Triumph",
+          "channel_id": "UCSJPFQdZwrOutnmSFYtbstA",
+          "channel": "The Critical Drinker",
+          "is_subscribed": false,
+          "view_count": 2502922,
+          "duration_seconds": 727,
+          "url": "https://www.youtube.com/watch?v=b_W0z6hZlrI"
+        }
+      ]
+    },
+    {
+      "title": "Project Hail Mary",
+      "year": "2026",
+      "score": 97.7,
+      "genres": [
+        "Science Fiction",
+        "Adventure",
+        "Comedy"
+      ],
+      "info_url": "https://www.themoviedb.org/movie/687163",
+      "nyt": {
+        "url": "https://www.nytimes.com/search?query=Project+Hail+Mary+2026+review&sections=Movies",
+        "label": "Search NYT",
+        "is_direct": false
+      },
+      "videos": [
+        {
+          "video_id": "QN3Tu5BSHVE",
+          "title": "Project Hail Mary is Delicious Hope-core",
+          "channel_id": "UCqTYHSnBUXZamsVcOlQf-fg",
+          "channel": "The Cosmonaut Variety Hour",
+          "is_subscribed": true,
+          "view_count": 382101,
+          "duration_seconds": 435,
+          "url": "https://www.youtube.com/watch?v=QN3Tu5BSHVE"
+        },
+        {
+          "video_id": "8JLe4RPyJL0",
+          "title": "Project Hail Mary Book VS Movie MEGASUMMARY",
+          "channel_id": "UCw--xPGVVxYzRsWyV1nFqgg",
+          "channel": "Daniel Greene",
+          "is_subscribed": true,
+          "view_count": 96489,
+          "duration_seconds": 8752,
+          "url": "https://www.youtube.com/watch?v=8JLe4RPyJL0"
+        },
+        {
+          "video_id": "ePgkTHoSwsA",
+          "title": "Lord & Miller Break Down Their Best Shots From The Lego Movie, Project Hail Mary and More",
+          "channel_id": "UCVtL1edhT8qqY-j2JIndMzg",
+          "channel": "CineFix",
+          "is_subscribed": true,
+          "view_count": 78541,
+          "duration_seconds": 810,
+          "url": "https://www.youtube.com/watch?v=ePgkTHoSwsA"
+        }
+      ]
+    },
+    {
+      "title": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
+      "year": "2025",
+      "score": 97.4,
+      "genres": [
+        "Animation",
+        "Action",
+        "Fantasy",
+        "Drama"
+      ],
+      "info_url": "https://www.themoviedb.org/movie/1311031",
+      "nyt": {
+        "url": "https://www.nytimes.com/search?query=Demon+Slayer%3A+Kimetsu+no+Yaiba+Infinity+Castle+2025+review&sections=Movies",
+        "label": "Search NYT",
+        "is_direct": false
+      },
+      "videos": [
+        {
+          "video_id": "WnfOuZLmPqw",
+          "title": "Demon Slayer: Kimetsu no Yaiba Infinity Castle - Movie Review",
+          "channel_id": "UCqGjEbwn6wGz1QYCtKV2yig",
+          "channel": "Austin Burke",
+          "is_subscribed": false,
+          "view_count": 47786,
+          "duration_seconds": 610,
+          "url": "https://www.youtube.com/watch?v=WnfOuZLmPqw"
+        }
+      ]
+    },
+    {
+      "title": "Forgotten Island",
+      "year": "2026",
+      "score": 94.2,
+      "genres": [
+        "Animation",
+        "Fantasy",
+        "Adventure",
+        "Family",
+        "Comedy"
+      ],
+      "info_url": "https://www.themoviedb.org/movie/1465063",
+      "nyt": {
+        "url": "https://www.nytimes.com/search?query=Forgotten+Island+2026+review&sections=Movies",
+        "label": "Search NYT",
+        "is_direct": false
+      },
+      "videos": [
+        {
+          "video_id": "B5tA1rMJ0HM",
+          "title": "DreamWorks Already Forgot about Forgotten Island",
+          "channel_id": "UCbASvEDWI7thFWz548yP68w",
+          "channel": "Darzii",
+          "is_subscribed": false,
+          "view_count": 664970,
+          "duration_seconds": 1362,
+          "url": "https://www.youtube.com/watch?v=B5tA1rMJ0HM"
+        },
+        {
+          "video_id": "md9W-MEbJQQ",
+          "title": "Forgotten Island and Primetime - Double Review",
+          "channel_id": "UC5UYMeKfZbFYnLHzoTJB1xA",
+          "channel": "Schaffrillas Productions",
+          "is_subscribed": false,
+          "view_count": 654224,
+          "duration_seconds": 659,
+          "url": "https://www.youtube.com/watch?v=md9W-MEbJQQ"
+        },
+        {
+          "video_id": "wVQTnPBkTDg",
+          "title": "FORGOTTEN ISLAND MOVIE REACTION \u2013Ths Was EXTREMELY Personall! | DreamWorks ANimation",
+          "channel_id": "UC7_WiJnJxpm4MRNesRttzWg",
+          "channel": "Reel Rejects",
+          "is_subscribed": false,
+          "view_count": 143001,
+          "duration_seconds": 4549,
+          "url": "https://www.youtube.com/watch?v=wVQTnPBkTDg"
+        }
+      ]
+    },
+    {
+      "title": "Spider-Man: Brand New Day",
+      "year": "2026",
+      "score": 93.5,
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "info_url": "https://www.themoviedb.org/movie/969681",
+      "nyt": {
+        "url": "https://www.nytimes.com/search?query=Spider-Man%3A+Brand+New+Day+2026+review&sections=Movies",
+        "label": "Search NYT",
+        "is_direct": false
+      },
+      "videos": [
+        {
+          "video_id": "B3GKKmZRrEU",
+          "title": "Spider-Man: Brand New Day - Cosmonaut Quickie",
+          "channel_id": "UCqTYHSnBUXZamsVcOlQf-fg",
+          "channel": "The Cosmonaut Variety Hour",
+          "is_subscribed": true,
+          "view_count": 925228,
+          "duration_seconds": 660,
+          "url": "https://www.youtube.com/watch?v=B3GKKmZRrEU"
+        },
+        {
+          "video_id": "nUNX2NSa2c8",
+          "title": "Is Spider-Man Brand New Day Any Good",
+          "channel_id": "UCq6VFHwMzcMXbuKyG7SQYIg",
+          "channel": "penguinz0",
+          "is_subscribed": false,
+          "view_count": 2941766,
+          "duration_seconds": 927,
+          "url": "https://www.youtube.com/watch?v=nUNX2NSa2c8"
+        },
+        {
+          "video_id": "52zdNZ-eJfk",
+          "title": "SPIDER-MAN: BRAND NEW DAY (2026) MOVIE REACTION \u2013 THIS WAS IT! \u2013 FIRST TIME WATCHING \u2013 REVIEW",
+          "channel_id": "UCiCUz1bHid4H9mu6g2IOjXg",
+          "channel": "The Media Knights",
+          "is_subscribed": false,
+          "view_count": 2286307,
+          "duration_seconds": 7767,
+          "url": "https://www.youtube.com/watch?v=52zdNZ-eJfk"
+        }
+      ]
+    },
+    {
+      "title": "Avatar Aang: The Last Airbender",
+      "year": "2026",
+      "score": 93.1,
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy",
+        "Action"
+      ],
+      "info_url": "https://www.themoviedb.org/movie/980431",
+      "nyt": {
+        "url": "https://www.nytimes.com/search?query=Avatar+Aang%3A+The+Last+Airbender+2026+review&sections=Movies",
+        "label": "Search NYT",
+        "is_direct": false
+      },
+      "videos": [
+        {
+          "video_id": "-yX7EXBqMhA",
+          "title": "Avatar Aang: The Last Airbender - An Overanalyzing Review",
+          "channel_id": "UCarhVHQDU63divhaYPScVnQ",
+          "channel": "Overanalyzing Avatar",
+          "is_subscribed": true,
+          "view_count": 461834,
+          "duration_seconds": 1976,
+          "url": "https://www.youtube.com/watch?v=-yX7EXBqMhA"
+        },
+        {
+          "video_id": "8aEP7zLn0HM",
+          "title": "Honest Trailers | Avatar Aang: The Last Airbender",
+          "channel_id": "UCOpcACMWblDls9Z6GERVi1A",
+          "channel": "Screen Junkies",
+          "is_subscribed": false,
+          "view_count": 718973,
+          "duration_seconds": 411,
+          "url": "https://www.youtube.com/watch?v=8aEP7zLn0HM"
+        },
+        {
+          "video_id": "_pOq0saP3Bg",
+          "title": "Avatar Aang The Last Airbender Movie 2026 - NO SPOILERS",
+          "channel_id": "UCAXR2zenCwvRIyQd9ydtfaA",
+          "channel": "Beyond The Trailer",
+          "is_subscribed": false,
+          "view_count": 41681,
+          "duration_seconds": 1024,
+          "url": "https://www.youtube.com/watch?v=_pOq0saP3Bg"
+        }
+      ]
+    },
+    {
+      "title": "The Furious",
+      "year": "2026",
+      "score": 89.0,
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "info_url": "https://www.themoviedb.org/movie/1280738",
+      "nyt": {
+        "url": "https://www.nytimes.com/search?query=The+Furious+2026+review&sections=Movies",
+        "label": "Search NYT",
+        "is_direct": false
+      },
+      "videos": [
+        {
+          "video_id": "aV61KqcjX1M",
+          "title": "The Furious - THIS Is How You Do Action Movies!",
+          "channel_id": "UCSJPFQdZwrOutnmSFYtbstA",
+          "channel": "The Critical Drinker",
+          "is_subscribed": false,
+          "view_count": 789084,
+          "duration_seconds": 314,
+          "url": "https://www.youtube.com/watch?v=aV61KqcjX1M"
+        },
+        {
+          "video_id": "RZz7Y3Kljfo",
+          "title": "The Furious Movie Review | Yogi Bolta Hai",
+          "channel_id": "UCIihexFQucy1Sm7V7yvL_mA",
+          "channel": "YOGI BOLTA HAI",
+          "is_subscribed": false,
+          "view_count": 403219,
+          "duration_seconds": 233,
+          "url": "https://www.youtube.com/watch?v=RZz7Y3Kljfo"
+        },
+        {
+          "video_id": "BlWv4pfuuLk",
+          "title": "The Furious - Movie Review",
+          "channel_id": "UC7v3-2K1N84V67IF-WTRG-Q",
+          "channel": "Jeremy Jahns",
+          "is_subscribed": false,
+          "view_count": 296772,
+          "duration_seconds": 335,
+          "url": "https://www.youtube.com/watch?v=BlWv4pfuuLk"
+        }
+      ]
+    },
+    {
+      "title": "Resident Evil",
+      "year": "2026",
+      "score": 88.4,
+      "genres": [
+        "Horror",
+        "Science Fiction",
+        "Adventure"
+      ],
+      "info_url": "https://www.themoviedb.org/movie/1423191",
+      "nyt": {
+        "url": "https://www.nytimes.com/search?query=Resident+Evil+2026+review&sections=Movies",
+        "label": "Search NYT",
+        "is_direct": false
+      },
+      "videos": [
+        {
+          "video_id": "oZNACzXiT14",
+          "title": "Resident Evil - Cosmonaut Quickie",
+          "channel_id": "UCqTYHSnBUXZamsVcOlQf-fg",
+          "channel": "The Cosmonaut Variety Hour",
+          "is_subscribed": true,
+          "view_count": 1004991,
+          "duration_seconds": 467,
+          "url": "https://www.youtube.com/watch?v=oZNACzXiT14"
+        },
+        {
+          "video_id": "bGlZ9w641jw",
+          "title": "Garbage Guide To Resident Evil 4",
+          "channel_id": "UCjdQaSJCYS4o2eG93MvIwqg",
+          "channel": "Kilian Experience",
+          "is_subscribed": true,
+          "view_count": 179343,
+          "duration_seconds": 1409,
+          "url": "https://www.youtube.com/watch?v=bGlZ9w641jw"
+        },
+        {
+          "video_id": "eYV8ECkmWik",
+          "title": "No.1 Trending HORROR Movie In Theatres Right Now - Resident Evil (2026) Explained In Hindi",
+          "channel_id": "UCfAU0IUm5GHxhaEv8RriZ_Q",
+          "channel": "Ghost Series",
+          "is_subscribed": false,
+          "view_count": 346310,
+          "duration_seconds": 1081,
+          "url": "https://www.youtube.com/watch?v=eYV8ECkmWik"
+        }
+      ]
+    },
+    {
+      "title": "Batman: Knightfall Part 1: Knightfall",
+      "year": "2026",
+      "score": 88.1,
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "info_url": "https://www.themoviedb.org/movie/1560520",
+      "nyt": {
+        "url": "https://www.nytimes.com/search?query=Batman%3A+Knightfall+Part+1%3A+Knightfall+2026+review&sections=Movies",
+        "label": "Search NYT",
+        "is_direct": false
+      },
+      "videos": [
+        {
+          "video_id": "_L8RckgbWhM",
+          "title": "Batman: Knightfall - Part 1: Knightfall - Movie Review!",
+          "channel_id": "UCs95gwav7frv5HTVqAGa7uQ",
+          "channel": "Tyrone Magnus",
+          "is_subscribed": false,
+          "view_count": 181786,
+          "duration_seconds": 409,
+          "url": "https://www.youtube.com/watch?v=_L8RckgbWhM"
+        },
+        {
+          "video_id": "YclnaOa7Sr0",
+          "title": "Batman Knightfall - Part 1 Knightfall Movie Review!!!!!!",
+          "channel_id": "UC2STU7GePBjtK7QoQAJKYjQ",
+          "channel": "Mr Phenom",
+          "is_subscribed": false,
+          "view_count": 1907,
+          "duration_seconds": 316,
+          "url": "https://www.youtube.com/watch?v=YclnaOa7Sr0"
+        },
+        {
+          "video_id": "JHGxyGAbU-g",
+          "title": "Batman: Knightfall Part 1 - Knightfall (2026) Movie Review",
+          "channel_id": "UCAhPZ5X7Pco27VJjqtET9uA",
+          "channel": "ramboraph4life",
+          "is_subscribed": false,
+          "view_count": 1145,
+          "duration_seconds": 1443,
+          "url": "https://www.youtube.com/watch?v=JHGxyGAbU-g"
+        }
+      ]
+    },
+    {
+      "title": "Coyote vs. Acme",
+      "year": "2026",
+      "score": 87.2,
+      "genres": [
+        "Comedy",
+        "Adventure",
+        "Family",
+        "Animation"
+      ],
+      "info_url": "https://www.themoviedb.org/movie/1204680",
+      "nyt": {
+        "url": "https://www.nytimes.com/search?query=Coyote+vs.+Acme+2026+review&sections=Movies",
+        "label": "Search NYT",
+        "is_direct": false
+      },
+      "videos": [
+        {
+          "video_id": "AxOmv3sXns0",
+          "title": "Coyote vs. Acme - Movie Review",
+          "channel_id": "UC7v3-2K1N84V67IF-WTRG-Q",
+          "channel": "Jeremy Jahns",
+          "is_subscribed": false,
+          "view_count": 812201,
+          "duration_seconds": 333,
+          "url": "https://www.youtube.com/watch?v=AxOmv3sXns0"
+        },
+        {
+          "video_id": "YsWk7I9NZvM",
+          "title": "Coyote Vs. Acme Leaves All The Critics Stunned",
+          "channel_id": "UCP1iRaFlS5EYjJBryFV9JPw",
+          "channel": "Looper",
+          "is_subscribed": false,
+          "view_count": 622565,
+          "duration_seconds": 255,
+          "url": "https://www.youtube.com/watch?v=YsWk7I9NZvM"
+        },
+        {
+          "video_id": "lZv5wyMYErk",
+          "title": "REVIEW: COYOTE VS. ACME",
+          "channel_id": "UCs5lja6sPeCDJLWWrWHK2hQ",
+          "channel": "Pop Culture Brain",
+          "is_subscribed": false,
+          "view_count": 284200,
+          "duration_seconds": 169,
+          "url": "https://www.youtube.com/watch?v=lZv5wyMYErk"
+        }
+      ]
+    }
+  ]
+}

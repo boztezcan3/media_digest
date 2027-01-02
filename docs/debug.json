@@ -1,69 +1,15 @@
 {
-  "as_of": "2027-01-01",
-  "window_start": "2026-10-01",
-  "window_end": "2026-12-31",
-  "candidates_checked": 71,
-  "scored_count": 69,
-  "unscored": [
-    {
-      "title": "Revenge",
-      "tmdb_id": 1620334,
-      "sources_found": [
-        "imdb"
-      ]
-    },
-    {
-      "title": "Mission: Cross 2",
-      "tmdb_id": 1579433,
-      "sources_found": [
-        "imdb"
-      ]
-    }
-  ],
+  "as_of": "2026-10-01",
+  "window_start": "2026-07-01",
+  "window_end": "2026-09-30",
+  "candidates_checked": 58,
+  "scored_count": 58,
+  "unscored": [],
   "all_scored": [
-    {
-      "title": "Wildwood",
-      "year": "2026",
-      "release_date": "2026-10-23",
-      "genres": [
-        "Animation",
-        "Fantasy",
-        "Adventure"
-      ],
-      "is_biopic": false,
-      "tmdb_votes": 642,
-      "ratings": {
-        "imdb": 83.0,
-        "metacritic": 87.0,
-        "tomatoes": 97.0,
-        "popcorn": 96.0,
-        "letterboxd": 86.0
-      },
-      "score": {
-        "base_score": 92.2,
-        "raw_adjustment": 8.0,
-        "adjustment": 8.0,
-        "adjustments": [
-          {
-            "label": "Fantasy",
-            "delta": 8.0
-          }
-        ],
-        "total_score": 100.0,
-        "sources_used": [
-          "tomatoes",
-          "popcorn",
-          "letterboxd",
-          "metacritic",
-          "imdb"
-        ]
-      },
-      "info_url": "https://www.themoviedb.org/movie/791523"
-    },
     {
       "title": "The Odyssey",
       "year": "2026",
-      "release_date": "2026-11-17",
+      "release_date": "2026-07-17",
       "genres": [
         "Adventure",
         "Action",
@@ -102,7 +48,7 @@
     {
       "title": "Project Hail Mary",
       "year": "2026",
-      "release_date": "2026-12-11",
+      "release_date": "2026-07-03",
       "genres": [
         "Science Fiction",
         "Adventure",
@@ -139,9 +85,49 @@
       "info_url": "https://www.themoviedb.org/movie/687163"
     },
     {
+      "title": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
+      "year": "2025",
+      "release_date": "2026-07-28",
+      "genres": [
+        "Animation",
+        "Action",
+        "Fantasy",
+        "Drama"
+      ],
+      "is_biopic": false,
+      "tmdb_votes": 2463,
+      "ratings": {
+        "imdb": 83.0,
+        "metacritic": 67.0,
+        "tomatoes": 98.0,
+        "popcorn": 98.0,
+        "letterboxd": 82.0
+      },
+      "score": {
+        "base_score": 89.4,
+        "raw_adjustment": 8.0,
+        "adjustment": 8.0,
+        "adjustments": [
+          {
+            "label": "Fantasy",
+            "delta": 8.0
+          }
+        ],
+        "total_score": 97.4,
+        "sources_used": [
+          "tomatoes",
+          "popcorn",
+          "letterboxd",
+          "metacritic",
+          "imdb"
+        ]
+      },
+      "info_url": "https://www.themoviedb.org/movie/1311031"
+    },
+    {
       "title": "Forgotten Island",
       "year": "2026",
-      "release_date": "2026-10-27",
+      "release_date": "2026-09-25",
       "genres": [
         "Animation",
         "Fantasy",
@@ -150,7 +136,7 @@
         "Comedy"
       ],
       "is_biopic": false,
-      "tmdb_votes": 369,
+      "tmdb_votes": 372,
       "ratings": {
         "imdb": 73.0,
         "metacritic": 74.0,
@@ -182,14 +168,14 @@
     {
       "title": "Spider-Man: Brand New Day",
       "year": "2026",
-      "release_date": "2026-10-06",
+      "release_date": "2026-07-31",
       "genres": [
         "Science Fiction",
         "Action",
         "Adventure"
       ],
       "is_biopic": false,
-      "tmdb_votes": 8054,
+      "tmdb_votes": 8067,
       "ratings": {
         "imdb": 78.0,
         "metacritic": 66.0,
@@ -219,35 +205,35 @@
       "info_url": "https://www.themoviedb.org/movie/969681"
     },
     {
-      "title": "Ray Gunn",
+      "title": "Avatar Aang: The Last Airbender",
       "year": "2026",
-      "release_date": "2026-12-04",
+      "release_date": "2026-07-24",
       "genres": [
         "Animation",
-        "Science Fiction",
-        "Crime",
-        "Mystery"
+        "Adventure",
+        "Fantasy",
+        "Action"
       ],
       "is_biopic": false,
-      "tmdb_votes": 587,
+      "tmdb_votes": 1560,
       "ratings": {
-        "imdb": 74.0,
-        "metacritic": 74.0,
-        "tomatoes": 89.0,
-        "popcorn": 96.0,
-        "letterboxd": 76.0
+        "imdb": 76.0,
+        "metacritic": 68.0,
+        "tomatoes": 90.0,
+        "popcorn": 99.0,
+        "letterboxd": 74.0
       },
       "score": {
-        "base_score": 85.0,
+        "base_score": 85.1,
         "raw_adjustment": 8.0,
         "adjustment": 8.0,
         "adjustments": [
           {
-            "label": "Science Fiction",
+            "label": "Fantasy",
             "delta": 8.0
           }
         ],
-        "total_score": 93.0,
+        "total_score": 93.1,
         "sources_used": [
           "tomatoes",
           "popcorn",
@@ -256,134 +242,32 @@
           "imdb"
         ]
       },
-      "info_url": "https://www.themoviedb.org/movie/940009"
+      "info_url": "https://www.themoviedb.org/movie/980431"
     },
     {
-      "title": "Once Upon a Time in the Middle East",
+      "title": "The Furious",
       "year": "2026",
-      "release_date": "2026-10-09",
+      "release_date": "2026-07-07",
       "genres": [
-        "Drama",
-        "War"
-      ],
-      "is_biopic": false,
-      "tmdb_votes": 94,
-      "ratings": {
-        "imdb": 82.0,
-        "letterboxd": 80.0,
-        "tomatoes": 100.0
-      },
-      "score": {
-        "base_score": 92.0,
-        "raw_adjustment": 0.0,
-        "adjustment": 0.0,
-        "adjustments": [],
-        "total_score": 92.0,
-        "sources_used": [
-          "tomatoes",
-          "letterboxd",
-          "imdb"
-        ]
-      },
-      "info_url": "https://www.themoviedb.org/movie/1391021"
-    },
-    {
-      "title": "Club Kid",
-      "year": "2026",
-      "release_date": "2026-11-06",
-      "genres": [
-        "Drama",
-        "Comedy"
-      ],
-      "is_biopic": false,
-      "tmdb_votes": 193,
-      "ratings": {
-        "imdb": 79.0,
-        "metacritic": 81.0,
-        "tomatoes": 98.0,
-        "popcorn": 96.0,
-        "letterboxd": 88.0
-      },
-      "score": {
-        "base_score": 91.5,
-        "raw_adjustment": 0.0,
-        "adjustment": 0.0,
-        "adjustments": [],
-        "total_score": 91.5,
-        "sources_used": [
-          "tomatoes",
-          "popcorn",
-          "letterboxd",
-          "metacritic",
-          "imdb"
-        ]
-      },
-      "info_url": "https://www.themoviedb.org/movie/1585239"
-    },
-    {
-      "title": "Scene",
-      "year": "2026",
-      "release_date": "2026-11-05",
-      "genres": [
-        "Comedy",
+        "Action",
+        "Crime",
         "Thriller"
       ],
       "is_biopic": false,
-      "tmdb_votes": 57,
+      "tmdb_votes": 992,
       "ratings": {
-        "imdb": 77.0,
-        "tomatoes": 100.0,
-        "popcorn": 92.0,
-        "letterboxd": 78.0
+        "imdb": 72.0,
+        "metacritic": 85.0,
+        "tomatoes": 97.0,
+        "popcorn": 95.0,
+        "letterboxd": 76.0
       },
       "score": {
-        "base_score": 91.1,
+        "base_score": 89.0,
         "raw_adjustment": 0.0,
         "adjustment": 0.0,
         "adjustments": [],
-        "total_score": 91.1,
-        "sources_used": [
-          "tomatoes",
-          "popcorn",
-          "letterboxd",
-          "imdb"
-        ]
-      },
-      "info_url": "https://www.themoviedb.org/movie/1402181"
-    },
-    {
-      "title": "Godzilla Minus Zero",
-      "year": "2026",
-      "release_date": "2026-11-06",
-      "genres": [
-        "Science Fiction",
-        "Horror",
-        "Action"
-      ],
-      "is_biopic": false,
-      "tmdb_votes": 398,
-      "ratings": {
-        "imdb": 78.0,
-        "metacritic": 74.0,
-        "tomatoes": 91.0,
-        "popcorn": 95.0,
-        "letterboxd": 80.0
-      },
-      "score": {
-        "base_score": 86.5,
-        "raw_adjustment": 2.0,
-        "adjustment": 2.0,
-        "adjustments": [
-          {
-            "label": "Science Fiction",
-            "delta": 8.0
-          },
-          {
-            "label": "Horror",
-            "delta": -6.0
-          }
-        ],
-        "total_score": 88.5,
+        "total_score": 89.0,
         "sources_used": [
           "tomatoes",
           "popcorn",
@@ -392,19 +276,19 @@
           "imdb"
         ]
       },
-      "info_url": "https://www.themoviedb.org/movie/1381071"
+      "info_url": "https://www.themoviedb.org/movie/1280738"
     },
     {
       "title": "Resident Evil",
       "year": "2026",
-      "release_date": "2026-11-03",
+      "release_date": "2026-09-18",
       "genres": [
         "Horror",
         "Science Fiction",
         "Adventure"
       ],
       "is_biopic": false,
-      "tmdb_votes": 3217,
+      "tmdb_votes": 3226,
       "ratings": {
         "imdb": 74.0,
         "metacritic": 79.0,
@@ -440,7 +324,7 @@
     {
       "title": "Batman: Knightfall Part 1: Knightfall",
       "year": "2026",
-      "release_date": "2026-12-07",
+      "release_date": "2026-08-25",
       "genres": [
         "Animation",
         "Action",
@@ -448,7 +332,7 @@
         "Drama"
       ],
       "is_biopic": false,
-      "tmdb_votes": 579,
+      "tmdb_votes": 581,
       "ratings": {
         "imdb": 77.0,
         "tomatoes": 92.0,
@@ -471,108 +355,9 @@
       "info_url": "https://www.themoviedb.org/movie/1560520"
     },
     {
-      "title": "LA BOLA NEGRA",
-      "year": "2026",
-      "release_date": "2026-10-16",
-      "genres": [
-        "Drama",
-        "War"
-      ],
-      "is_biopic": false,
-      "tmdb_votes": 467,
-      "ratings": {
-        "imdb": 80.0,
-        "metacritic": 78.0,
-        "tomatoes": 87.0,
-        "popcorn": 97.0,
-        "letterboxd": 88.0
-      },
-      "score": {
-        "base_score": 87.6,
-        "raw_adjustment": 0.0,
-        "adjustment": 0.0,
-        "adjustments": [],
-        "total_score": 87.6,
-        "sources_used": [
-          "tomatoes",
-          "popcorn",
-          "letterboxd",
-          "metacritic",
-          "imdb"
-        ]
-      },
-      "info_url": "https://www.themoviedb.org/movie/1422041"
-    },
-    {
-      "title": "Wild Horse Nine",
-      "year": "2026",
-      "release_date": "2026-11-06",
-      "genres": [
-        "Comedy",
-        "Crime",
-        "Thriller"
-      ],
-      "is_biopic": false,
-      "tmdb_votes": 468,
-      "ratings": {
-        "imdb": 81.0,
-        "metacritic": 77.0,
-        "tomatoes": 93.0,
-        "popcorn": 92.0,
-        "letterboxd": 82.0
-      },
-      "score": {
-        "base_score": 87.5,
-        "raw_adjustment": 0.0,
-        "adjustment": 0.0,
-        "adjustments": [],
-        "total_score": 87.5,
-        "sources_used": [
-          "tomatoes",
-          "popcorn",
-          "letterboxd",
-          "metacritic",
-          "imdb"
-        ]
-      },
-      "info_url": "https://www.themoviedb.org/movie/891621"
-    },
-    {
-      "title": "Possible Love",
-      "year": "2026",
-      "release_date": "2026-10-23",
-      "genres": [
-        "Drama"
-      ],
-      "is_biopic": false,
-      "tmdb_votes": 192,
-      "ratings": {
-        "imdb": 75.0,
-        "metacritic": 95.0,
-        "tomatoes": 95.0,
-        "popcorn": 80.0,
-        "letterboxd": 82.0
-      },
-      "score": {
-        "base_score": 87.3,
-        "raw_adjustment": 0.0,
-        "adjustment": 0.0,
-        "adjustments": [],
-        "total_score": 87.3,
-        "sources_used": [
-          "tomatoes",
-          "popcorn",
-          "letterboxd",
-          "metacritic",
-          "imdb"
-        ]
-      },
-      "info_url": "https://www.themoviedb.org/movie/1483525"
-    },
-    {
       "title": "Coyote vs. Acme",
       "year": "2026",
-      "release_date": "2026-11-02",
+      "release_date": "2026-08-28",
       "genres": [
         "Comedy",
         "Adventure",
@@ -605,100 +390,29 @@
       "info_url": "https://www.themoviedb.org/movie/1204680"
     },
     {
-      "title": "De Gaulle: Libert\u00e9",
+      "title": "The Sheep Detectives",
       "year": "2026",
-      "release_date": "2026-12-04",
+      "release_date": "2026-09-29",
       "genres": [
-        "History",
-        "Drama",
-        "War"
-      ],
-      "is_biopic": false,
-      "tmdb_votes": 298,
-      "ratings": {
-        "imdb": 78.0,
-        "tomatoes": 96.0,
-        "popcorn": 84.0,
-        "letterboxd": 78.0
-      },
-      "score": {
-        "base_score": 87.2,
-        "raw_adjustment": 0.0,
-        "adjustment": 0.0,
-        "adjustments": [],
-        "total_score": 87.2,
-        "sources_used": [
-          "tomatoes",
-          "popcorn",
-          "letterboxd",
-          "imdb"
-        ]
-      },
-      "info_url": "https://www.themoviedb.org/movie/1165369"
-    },
-    {
-      "title": "Dune: Part Three",
-      "year": "2026",
-      "release_date": "2026-12-18",
-      "genres": [
-        "Science Fiction",
-        "Drama",
-        "Action"
-      ],
-      "is_biopic": false,
-      "tmdb_votes": 1132,
-      "ratings": {
-        "imdb": 77.0,
-        "metacritic": 65.0,
-        "tomatoes": 77.0,
-        "popcorn": 87.0,
-        "letterboxd": 82.0
-      },
-      "score": {
-        "base_score": 78.5,
-        "raw_adjustment": 8.0,
-        "adjustment": 8.0,
-        "adjustments": [
-          {
-            "label": "Science Fiction",
-            "delta": 8.0
-          }
-        ],
-        "total_score": 86.5,
-        "sources_used": [
-          "tomatoes",
-          "popcorn",
-          "letterboxd",
-          "metacritic",
-          "imdb"
-        ]
-      },
-      "info_url": "https://www.themoviedb.org/movie/1170608"
-    },
-    {
-      "title": "The Debut",
-      "year": "2026",
-      "release_date": "2026-12-11",
-      "genres": [
-        "Music",
         "Comedy",
-        "Drama"
+        "Mystery",
+        "Family"
       ],
       "is_biopic": false,
-      "tmdb_votes": 45,
+      "tmdb_votes": 2103,
       "ratings": {
-        "imdb": 78.0,
-        "metacritic": 77.0,
-        "tomatoes": 92.0,
-        "popcorn": 87.0,
-        "letterboxd": 82.0
+        "imdb": 73.0,
+        "metacritic": 72.0,
+        "tomatoes": 95.0,
+        "popcorn": 96.0,
+        "letterboxd": 76.0
       },
       "score": {
-        "base_score": 85.6,
+        "base_score": 86.8,
         "raw_adjustment": 0.0,
         "adjustment": 0.0,
         "adjustments": [],
-        "total_score": 85.6,
+        "total_score": 86.8,
         "sources_used": [
           "tomatoes",
           "popcorn",
@@ -707,80 +421,31 @@
           "imdb"
         ]
       },
-      "info_url": "https://www.themoviedb.org/movie/1391239"
+      "info_url": "https://www.themoviedb.org/movie/1301421"
     },
     {
-      "title": "Ramayana: Rise of a Legend",
+      "title": "Dear You",
       "year": "2026",
-      "release_date": "2026-11-05",
+      "release_date": "2026-09-04",
       "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy"
+        "Drama",
+        "Comedy"
       ],
       "is_biopic": false,
-      "tmdb_votes": 139,
+      "tmdb_votes": 109,
       "ratings": {
         "imdb": 80.0,
-        "metacritic": 58.0,
-        "tomatoes": 78.0,
-        "popcorn": 92.0,
-        "letterboxd": 70.0
-      },
-      "score": {
-        "base_score": 77.5,
-        "raw_adjustment": 8.0,
-        "adjustment": 8.0,
-        "adjustments": [
-          {
-            "label": "Fantasy",
-            "delta": 8.0
-          }
-        ],
-        "total_score": 85.5,
-        "sources_used": [
-          "tomatoes",
-          "popcorn",
-          "letterboxd",
-          "metacritic",
-          "imdb"
-        ]
-      },
-      "info_url": "https://www.themoviedb.org/movie/656908"
-    },
-    {
-      "title": "Wicker",
-      "year": "2026",
-      "release_date": "2026-10-23",
-      "genres": [
-        "Romance",
-        "Comedy",
-        "Fantasy"
-      ],
-      "is_biopic": false,
-      "tmdb_votes": 219,
-      "ratings": {
-        "imdb": 72.0,
         "metacritic": 70.0,
-        "tomatoes": 95.0,
-        "popcorn": 91.0,
-        "letterboxd": 72.0
+        "tomatoes": 91.0,
+        "popcorn": 97.0,
+        "letterboxd": 80.0
       },
       "score": {
-        "base_score": 84.5,
+        "base_score": 86.6,
         "raw_adjustment": 0.0,
         "adjustment": 0.0,
-        "adjustments": [
-          {
-            "label": "Romance",
-            "delta": -8.0
-          },
-          {
-            "label": "Fantasy",
-            "delta": 8.0
-          }
-        ],
-        "total_score": 84.5,
+        "adjustments": [],
+        "total_score": 86.6,
         "sources_used": [
           "tomatoes",
           "popcorn",
@@ -789,30 +454,65 @@
           "imdb"
         ]
       },
-      "info_url": "https://www.themoviedb.org/movie/1195803"
+      "info_url": "https://www.themoviedb.org/movie/1671548"
     },
     {
-      "title": "Fjord",
+      "title": "Your Mother Your Mother Your Mother",
       "year": "2026",
-      "release_date": "2026-10-09",
+      "release_date": "2026-09-25",
       "genres": [
+        "Crime",
+        "Thriller",
         "Drama"
       ],
       "is_biopic": false,
-      "tmdb_votes": 298,
+      "tmdb_votes": 188,
       "ratings": {
-        "imdb": 74.0,
-        "metacritic": 78.0,
-        "tomatoes": 91.0,
-        "popcorn": 88.0,
+        "imdb": 65.0,
+        "metacritic": 82.0,
+        "tomatoes": 95.0,
+        "popcorn": 91.0,
+        "letterboxd": 76.0
+      },
+      "score": {
+        "base_score": 86.2,
+        "raw_adjustment": 0.0,
+        "adjustment": 0.0,
+        "adjustments": [],
+        "total_score": 86.2,
+        "sources_used": [
+          "tomatoes",
+          "popcorn",
+          "letterboxd",
+          "metacritic",
+          "imdb"
+        ]
+      },
+      "info_url": "https://www.themoviedb.org/movie/1437396"
+    },
+    {
+      "title": "Tuner",
+      "year": "2026",
+      "release_date": "2026-09-21",
+      "genres": [
+        "Crime",
+        "Thriller"
+      ],
+      "is_biopic": false,
+      "tmdb_votes": 787,
+      "ratings": {
+        "imdb": 72.0,
+        "metacritic": 75.0,
+        "tomatoes": 94.0,
+        "popcorn": 94.0,
         "letterboxd": 74.0
       },
       "score": {
-        "base_score": 84.0,
+        "base_score": 86.0,
         "raw_adjustment": 0.0,
         "adjustment": 0.0,
         "adjustments": [],
-        "total_score": 84.0,
+        "total_score": 86.0,
         "sources_used": [
           "tomatoes",
           "popcorn",
@@ -821,12 +521,47 @@
           "imdb"
         ]
       },
-      "info_url": "https://www.themoviedb.org/movie/1401459"
+      "info_url": "https://www.themoviedb.org/movie/1340206"
+    },
+    {
+      "title": "Toy Story 5",
+      "year": "2026",
+      "release_date": "2026-08-18",
+      "genres": [
+        "Animation",
+        "Family",
+        "Comedy",
+        "Adventure"
+      ],
+      "is_biopic": false,
+      "tmdb_votes": 3108,
+      "ratings": {
+        "imdb": 73.0,
+        "metacritic": 73.0,
+        "tomatoes": 93.0,
+        "popcorn": 94.0,
+        "letterboxd": 72.0
+      },
+      "score": {
+        "base_score": 85.1,
+        "raw_adjustment": 0.0,
+        "adjustment": 0.0,
+        "adjustments": [],
+        "total_score": 85.1,
+        "sources_used": [
+          "tomatoes",
+          "popcorn",
+          "letterboxd",
+          "metacritic",
+          "imdb"
+        ]
+      },
+      "info_url": "https://www.themoviedb.org/movie/1084244"
     },
     {
       "title": "Minions & Monsters",
       "year": "2026",
-      "release_date": "2026-10-28",
+      "release_date": "2026-07-01",
       "genres": [
         "Adventure",
         "Animation",
@@ -865,61 +600,33 @@
       "info_url": "https://www.themoviedb.org/movie/1315772"
     },
     {
-      "title": "The Shadow's Edge",
+      "title": "I Swear",
       "year": "2025",
-      "release_date": "2026-11-03",
-      "genres": [
-        "Action",
-        "Crime",
-        "Drama",
-        "Thriller"
-      ],
-      "is_biopic": false,
-      "tmdb_votes": 1672,
-      "ratings": {
-        "imdb": 70.0,
-        "tomatoes": 83.0,
-        "popcorn": 97.0,
-        "letterboxd": 70.0
-      },
-      "score": {
-        "base_score": 83.3,
-        "raw_adjustment": 0.0,
-        "adjustment": 0.0,
-        "adjustments": [],
-        "total_score": 83.3,
-        "sources_used": [
-          "tomatoes",
-          "popcorn",
-          "letterboxd",
-          "imdb"
-        ]
-      },
-      "info_url": "https://www.themoviedb.org/movie/1419406"
-    },
-    {
-      "title": "Fatherland",
-      "year": "2026",
-      "release_date": "2026-10-23",
+      "release_date": "2026-08-22",
       "genres": [
         "Drama",
         "History"
       ],
-      "is_biopic": false,
-      "tmdb_votes": 169,
+      "is_biopic": true,
+      "tmdb_votes": 811,
       "ratings": {
-        "imdb": 72.0,
-        "metacritic": 86.0,
-        "tomatoes": 93.0,
-        "popcorn": 77.0,
-        "letterboxd": 72.0
+        "imdb": 83.0,
+        "metacritic": 70.0,
+        "tomatoes": 96.0,
+        "popcorn": 98.0,
+        "letterboxd": 86.0
       },
       "score": {
-        "base_score": 82.7,
-        "raw_adjustment": 0.0,
-        "adjustment": 0.0,
-        "adjustments": [],
-        "total_score": 82.7,
+        "base_score": 89.8,
+        "raw_adjustment": -6.0,
+        "adjustment": -6.0,
+        "adjustments": [
+          {
+            "label": "Biopic",
+            "delta": -6.0
+          }
+        ],
+        "total_score": 83.8,
         "sources_used": [
           "tomatoes",
           "popcorn",
@@ -928,19 +635,60 @@
           "imdb"
         ]
       },
-      "info_url": "https://www.themoviedb.org/movie/1437696"
+      "info_url": "https://www.themoviedb.org/movie/1317149"
+    },
+    {
+      "title": "PAW Patrol: The Dino Movie",
+      "year": "2026",
+      "release_date": "2026-08-14",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Family",
+        "Fantasy",
+        "Comedy"
+      ],
+      "is_biopic": false,
+      "tmdb_votes": 221,
+      "ratings": {
+        "imdb": 60.0,
+        "metacritic": 47.0,
+        "tomatoes": 84.0,
+        "popcorn": 94.0,
+        "letterboxd": 58.0
+      },
+      "score": {
+        "base_score": 74.6,
+        "raw_adjustment": 8.0,
+        "adjustment": 8.0,
+        "adjustments": [
+          {
+            "label": "Fantasy",
+            "delta": 8.0
+          }
+        ],
+        "total_score": 82.6,
+        "sources_used": [
+          "tomatoes",
+          "popcorn",
+          "letterboxd",
+          "metacritic",
+          "imdb"
+        ]
+      },
+      "info_url": "https://www.themoviedb.org/movie/1185806"
     },
     {
       "title": "The End of Oak Street",
       "year": "2026",
-      "release_date": "2026-11-13",
+      "release_date": "2026-08-14",
       "genres": [
         "Science Fiction",
         "Mystery",
         "Thriller"
       ],
       "is_biopic": false,
-      "tmdb_votes": 2915,
+      "tmdb_votes": 2925,
       "ratings": {
         "imdb": 61.0,
         "metacritic": 69.0,
@@ -970,54 +718,15 @@
       "info_url": "https://www.themoviedb.org/movie/1101383"
     },
     {
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "year": "2026",
-      "release_date": "2026-11-20",
-      "genres": [
-        "Science Fiction",
-        "Action",
-        "Adventure"
-      ],
-      "is_biopic": false,
-      "tmdb_votes": 1025,
-      "ratings": {
-        "imdb": 73.0,
-        "metacritic": 55.0,
-        "tomatoes": 66.0,
-        "popcorn": 93.0,
-        "letterboxd": 78.0
-      },
-      "score": {
-        "base_score": 73.6,
-        "raw_adjustment": 8.0,
-        "adjustment": 8.0,
-        "adjustments": [
-          {
-            "label": "Science Fiction",
-            "delta": 8.0
-          }
-        ],
-        "total_score": 81.6,
-        "sources_used": [
-          "tomatoes",
-          "popcorn",
-          "letterboxd",
-          "metacritic",
-          "imdb"
-        ]
-      },
-      "info_url": "https://www.themoviedb.org/movie/1300968"
-    },
-    {
       "title": "Obsession",
       "year": "2026",
-      "release_date": "2026-10-14",
+      "release_date": "2026-07-17",
       "genres": [
         "Horror",
         "Thriller"
       ],
       "is_biopic": false,
-      "tmdb_votes": 7235,
+      "tmdb_votes": 7243,
       "ratings": {
         "imdb": 78.0,
         "metacritic": 77.0,
@@ -1047,21 +756,19 @@
       "info_url": "https://www.themoviedb.org/movie/1339713"
     },
     {
-      "title": "Batman: Knightfall Part 2: Knightquest",
+      "title": "One Last Shot",
       "year": "2026",
-      "release_date": "2026-12-15",
+      "release_date": "2026-09-22",
       "genres": [
-        "Animation",
         "Action",
-        "Adventure"
+        "Thriller"
       ],
       "is_biopic": false,
-      "tmdb_votes": 89,
+      "tmdb_votes": 195,
       "ratings": {
-        "imdb": 72.0,
-        "tomatoes": 80.0,
-        "popcorn": 92.0,
-        "letterboxd": 70.0
+        "imdb": 51.0,
+        "tomatoes": 100.0,
+        "letterboxd": 56.0
       },
       "score": {
         "base_score": 80.8,
@@ -1071,17 +778,16 @@
         "total_score": 80.8,
         "sources_used": [
           "tomatoes",
-          "popcorn",
           "letterboxd",
           "imdb"
         ]
       },
-      "info_url": "https://www.themoviedb.org/movie/1389765"
+      "info_url": "https://www.themoviedb.org/movie/1607127"
     },
     {
       "title": "Hope",
       "year": "2026",
-      "release_date": "2026-10-13",
+      "release_date": "2026-09-09",
       "genres": [
         "Science Fiction",
         "Mystery",
@@ -1118,47 +824,58 @@
       "info_url": "https://www.themoviedb.org/movie/1058424"
     },
     {
-      "title": "Proxies",
+      "title": "Masters of the Universe",
       "year": "2026",
-      "release_date": "2026-12-11",
+      "release_date": "2026-07-22",
       "genres": [
-        "Mystery",
-        "Thriller",
-        "Crime"
+        "Action",
+        "Fantasy",
+        "Science Fiction"
       ],
       "is_biopic": false,
-      "tmdb_votes": 507,
+      "tmdb_votes": 2500,
       "ratings": {
-        "imdb": 75.0,
-        "tomatoes": 80.0,
-        "popcorn": 87.0,
-        "letterboxd": 74.0
+        "imdb": 64.0,
+        "metacritic": 52.0,
+        "tomatoes": 67.0,
+        "popcorn": 85.0,
+        "letterboxd": 60.0
       },
       "score": {
-        "base_score": 80.4,
-        "raw_adjustment": 0.0,
-        "adjustment": 0.0,
-        "adjustments": [],
-        "total_score": 80.4,
+        "base_score": 67.9,
+        "raw_adjustment": 16.0,
+        "adjustment": 12.0,
+        "adjustments": [
+          {
+            "label": "Fantasy",
+            "delta": 8.0
+          },
+          {
+            "label": "Science Fiction",
+            "delta": 8.0
+          }
+        ],
+        "total_score": 79.9,
         "sources_used": [
           "tomatoes",
           "popcorn",
           "letterboxd",
+          "metacritic",
           "imdb"
         ]
       },
-      "info_url": "https://www.themoviedb.org/movie/1623160"
+      "info_url": "https://www.themoviedb.org/movie/454639"
     },
     {
       "title": "Heart of the Beast",
       "year": "2026",
-      "release_date": "2026-11-10",
+      "release_date": "2026-09-25",
       "genres": [
         "Adventure",
         "Thriller"
       ],
       "is_biopic": false,
-      "tmdb_votes": 1699,
+      "tmdb_votes": 1710,
       "ratings": {
         "imdb": 70.0,
         "metacritic": 66.0,
@@ -1183,96 +900,15 @@
       "info_url": "https://www.themoviedb.org/movie/1263337"
     },
     {
-      "title": "Clayface",
-      "year": "2026",
-      "release_date": "2026-10-23",
-      "genres": [
-        "Horror",
-        "Thriller",
-        "Science Fiction"
-      ],
-      "is_biopic": false,
-      "tmdb_votes": 1404,
-      "ratings": {
-        "imdb": 73.0,
-        "metacritic": 58.0,
-        "tomatoes": 77.0,
-        "popcorn": 93.0,
-        "letterboxd": 74.0
-      },
-      "score": {
-        "base_score": 77.3,
-        "raw_adjustment": 2.0,
-        "adjustment": 2.0,
-        "adjustments": [
-          {
-            "label": "Horror",
-            "delta": -6.0
-          },
-          {
-            "label": "Science Fiction",
-            "delta": 8.0
-          }
-        ],
-        "total_score": 79.3,
-        "sources_used": [
-          "tomatoes",
-          "popcorn",
-          "letterboxd",
-          "metacritic",
-          "imdb"
-        ]
-      },
-      "info_url": "https://www.themoviedb.org/movie/1400940"
-    },
-    {
-      "title": "I Play Rocky",
-      "year": "2026",
-      "release_date": "2026-11-06",
-      "genres": [
-        "Drama",
-        "History"
-      ],
-      "is_biopic": true,
-      "tmdb_votes": 427,
-      "ratings": {
-        "imdb": 81.0,
-        "metacritic": 68.0,
-        "tomatoes": 87.0,
-        "popcorn": 98.0,
-        "letterboxd": 78.0
-      },
-      "score": {
-        "base_score": 85.0,
-        "raw_adjustment": -6.0,
-        "adjustment": -6.0,
-        "adjustments": [
-          {
-            "label": "Biopic",
-            "delta": -6.0
-          }
-        ],
-        "total_score": 79.0,
-        "sources_used": [
-          "tomatoes",
-          "popcorn",
-          "letterboxd",
-          "metacritic",
-          "imdb"
-        ]
-      },
-      "info_url": "https://www.themoviedb.org/movie/1286656"
-    },
-    {
       "title": "Disclosure Day",
       "year": "2026",
-      "release_date": "2026-10-09",
+      "release_date": "2026-07-21",
       "genres": [
         "Science Fiction",
         "Thriller"
       ],
       "is_biopic": false,
-      "tmdb_votes": 4353,
+      "tmdb_votes": 4359,
       "ratings": {
         "imdb": 63.0,
         "metacritic": 74.0,
@@ -1304,14 +940,14 @@
     {
       "title": "The Invite",
       "year": "2026",
-      "release_date": "2026-10-23",
+      "release_date": "2026-07-03",
       "genres": [
         "Comedy",
         "Drama",
         "Romance"
       ],
       "is_biopic": false,
-      "tmdb_votes": 1247,
+      "tmdb_votes": 1252,
       "ratings": {
         "imdb": 73.0,
         "metacritic": 82.0,
@@ -1341,33 +977,73 @@
       "info_url": "https://www.themoviedb.org/movie/950028"
     },
     {
-      "title": "Steps",
+      "title": "Colony",
       "year": "2026",
-      "release_date": "2026-11-20",
+      "release_date": "2026-08-28",
       "genres": [
-        "Animation",
-        "Family",
-        "Comedy",
-        "Adventure",
-        "Fantasy"
+        "Horror",
+        "Action",
+        "Science Fiction"
       ],
       "is_biopic": false,
-      "tmdb_votes": 285,
+      "tmdb_votes": 1770,
       "ratings": {
-        "imdb": 67.0,
-        "metacritic": 55.0,
-        "tomatoes": 77.0,
-        "popcorn": 74.0,
-        "letterboxd": 66.0
+        "imdb": 65.0,
+        "metacritic": 57.0,
+        "tomatoes": 81.0,
+        "popcorn": 93.0,
+        "letterboxd": 68.0
       },
       "score": {
-        "base_score": 70.3,
-        "raw_adjustment": 8.0,
-        "adjustment": 8.0,
+        "base_score": 76.8,
+        "raw_adjustment": 2.0,
+        "adjustment": 2.0,
         "adjustments": [
           {
-            "label": "Fantasy",
+            "label": "Horror",
+            "delta": -6.0
+          },
+          {
+            "label": "Science Fiction",
             "delta": 8.0
+          }
+        ],
+        "total_score": 78.8,
+        "sources_used": [
+          "tomatoes",
+          "popcorn",
+          "letterboxd",
+          "metacritic",
+          "imdb"
+        ]
+      },
+      "info_url": "https://www.themoviedb.org/movie/1375646"
+    },
+    {
+      "title": "Hamnet",
+      "year": "2025",
+      "release_date": "2026-07-06",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "is_biopic": false,
+      "tmdb_votes": 1867,
+      "ratings": {
+        "imdb": 78.0,
+        "metacritic": 84.0,
+        "tomatoes": 86.0,
+        "popcorn": 93.0,
+        "letterboxd": 84.0
+      },
+      "score": {
+        "base_score": 86.3,
+        "raw_adjustment": -8.0,
+        "adjustment": -8.0,
+        "adjustments": [
+          {
+            "label": "Romance",
+            "delta": -8.0
           }
         ],
         "total_score": 78.3,
@@ -1379,35 +1055,37 @@
           "imdb"
         ]
       },
-      "info_url": "https://www.themoviedb.org/movie/1595124"
+      "info_url": "https://www.themoviedb.org/movie/858024"
     },
     {
-      "title": "Hexed",
+      "title": "Backrooms",
       "year": "2026",
-      "release_date": "2026-11-25",
+      "release_date": "2026-07-03",
       "genres": [
-        "Animation",
-        "Adventure",
-        "Fantasy",
-        "Family",
-        "Comedy"
+        "Horror",
+        "Mystery",
+        "Science Fiction"
       ],
       "is_biopic": false,
-      "tmdb_votes": 153,
+      "tmdb_votes": 4469,
       "ratings": {
-        "imdb": 66.0,
-        "metacritic": 57.0,
-        "tomatoes": 68.0,
-        "popcorn": 89.0,
-        "letterboxd": 60.0
+        "imdb": 67.0,
+        "metacritic": 76.0,
+        "tomatoes": 85.0,
+        "popcorn": 74.0,
+        "letterboxd": 66.0
       },
       "score": {
-        "base_score": 70.2,
-        "raw_adjustment": 8.0,
-        "adjustment": 8.0,
+        "base_score": 76.2,
+        "raw_adjustment": 2.0,
+        "adjustment": 2.0,
         "adjustments": [
           {
-            "label": "Fantasy",
+            "label": "Horror",
+            "delta": -6.0
+          },
+          {
+            "label": "Science Fiction",
             "delta": 8.0
           }
         ],
@@ -1420,19 +1098,63 @@
           "imdb"
         ]
       },
-      "info_url": "https://www.themoviedb.org/movie/1538497"
+      "info_url": "https://www.themoviedb.org/movie/1083381"
+    },
+    {
+      "title": "Buddy",
+      "year": "2026",
+      "release_date": "2026-08-28",
+      "genres": [
+        "Horror",
+        "Comedy",
+        "Fantasy",
+        "Mystery"
+      ],
+      "is_biopic": false,
+      "tmdb_votes": 415,
+      "ratings": {
+        "imdb": 65.0,
+        "metacritic": 68.0,
+        "tomatoes": 89.0,
+        "popcorn": 75.0,
+        "letterboxd": 62.0
+      },
+      "score": {
+        "base_score": 75.9,
+        "raw_adjustment": 2.0,
+        "adjustment": 2.0,
+        "adjustments": [
+          {
+            "label": "Horror",
+            "delta": -6.0
+          },
+          {
+            "label": "Fantasy",
+            "delta": 8.0
+          }
+        ],
+        "total_score": 77.9,
+        "sources_used": [
+          "tomatoes",
+          "popcorn",
+          "letterboxd",
+          "metacritic",
+          "imdb"
+        ]
+      },
+      "info_url": "https://www.themoviedb.org/movie/1514026"
     },
     {
       "title": "Primetime",
       "year": "2026",
-      "release_date": "2026-11-03",
+      "release_date": "2026-09-25",
       "genres": [
         "Thriller",
         "Drama",
         "Crime"
       ],
       "is_biopic": false,
-      "tmdb_votes": 674,
+      "tmdb_votes": 677,
       "ratings": {
         "imdb": 68.0,
         "metacritic": 68.0,
@@ -1457,94 +1179,34 @@
       "info_url": "https://www.themoviedb.org/movie/1375441"
     },
     {
-      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "title": "The Mandalorian and Grogu",
       "year": "2026",
-      "release_date": "2026-11-25",
+      "release_date": "2026-07-21",
       "genres": [
-        "Comedy",
-        "Crime"
+        "Action",
+        "Adventure",
+        "Science Fiction"
       ],
       "is_biopic": false,
-      "tmdb_votes": 586,
-      "ratings": {
-        "imdb": 73.0,
-        "metacritic": 68.0,
-        "tomatoes": 78.0,
-        "popcorn": 90.0,
-        "letterboxd": 70.0
-      },
-      "score": {
-        "base_score": 77.8,
-        "raw_adjustment": 0.0,
-        "adjustment": 0.0,
-        "adjustments": [],
-        "total_score": 77.8,
-        "sources_used": [
-          "tomatoes",
-          "popcorn",
-          "letterboxd",
-          "metacritic",
-          "imdb"
-        ]
-      },
-      "info_url": "https://www.themoviedb.org/movie/1457866"
-    },
-    {
-      "title": "Paper Tiger",
-      "year": "2026",
-      "release_date": "2026-11-13",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Thriller"
-      ],
-      "is_biopic": false,
-      "tmdb_votes": 239,
+      "tmdb_votes": 2173,
       "ratings": {
         "imdb": 67.0,
-        "metacritic": 81.0,
-        "tomatoes": 87.0,
-        "popcorn": 70.0,
-        "letterboxd": 68.0
-      },
-      "score": {
-        "base_score": 77.0,
-        "raw_adjustment": 0.0,
-        "adjustment": 0.0,
-        "adjustments": [],
-        "total_score": 77.0,
-        "sources_used": [
-          "tomatoes",
-          "popcorn",
-          "letterboxd",
-          "metacritic",
-          "imdb"
-        ]
-      },
-      "info_url": "https://www.themoviedb.org/movie/1381273"
-    },
-    {
-      "title": "Give Me Some Sugah",
-      "year": "2026",
-      "release_date": "2026-12-16",
-      "genres": [
-        "Drama"
-      ],
-      "is_biopic": false,
-      "tmdb_votes": 117,
-      "ratings": {
-        "imdb": 68.0,
-        "metacritic": 57.0,
-        "tomatoes": 91.0,
-        "popcorn": 82.0,
+        "metacritic": 53.0,
+        "tomatoes": 60.0,
+        "popcorn": 86.0,
         "letterboxd": 62.0
       },
       "score": {
-        "base_score": 77.0,
-        "raw_adjustment": 0.0,
-        "adjustment": 0.0,
-        "adjustments": [],
-        "total_score": 77.0,
+        "base_score": 66.5,
+        "raw_adjustment": 8.0,
+        "adjustment": 8.0,
+        "adjustments": [
+          {
+            "label": "Science Fiction",
+            "delta": 8.0
+          }
+        ],
+        "total_score": 74.5,
         "sources_used": [
           "tomatoes",
           "popcorn",
@@ -1553,60 +1215,95 @@
           "imdb"
         ]
       },
-      "info_url": "https://www.themoviedb.org/movie/1559982"
+      "info_url": "https://www.themoviedb.org/movie/1228710"
     },
     {
-      "title": "The Housemaid",
-      "year": "2025",
-      "release_date": "2026-10-09",
-      "genres": [
-        "Mystery",
-        "Thriller"
-      ],
-      "is_biopic": false,
-      "tmdb_votes": 3541,
-      "ratings": {
-        "imdb": 67.0,
-        "metacritic": 65.0,
-        "tomatoes": 74.0,
-        "popcorn": 92.0,
-        "letterboxd": 60.0
-      },
-      "score": {
-        "base_score": 74.3,
-        "raw_adjustment": 0.0,
-        "adjustment": 0.0,
-        "adjustments": [],
-        "total_score": 74.3,
-        "sources_used": [
-          "tomatoes",
-          "popcorn",
-          "letterboxd",
-          "metacritic",
-          "imdb"
-        ]
-      },
-      "info_url": "https://www.themoviedb.org/movie/1368166"
-    },
-    {
-      "title": "Ebenezer",
+      "title": "The Devil Wears Prada 2",
       "year": "2026",
-      "release_date": "2026-11-13",
+      "release_date": "2026-07-29",
       "genres": [
-        "Fantasy",
-        "Comedy"
+        "Comedy",
+        "Drama"
       ],
       "is_biopic": false,
-      "tmdb_votes": 530,
+      "tmdb_votes": 2713,
       "ratings": {
-        "imdb": 71.0,
-        "metacritic": 46.0,
-        "tomatoes": 55.0,
-        "popcorn": 89.0,
-        "letterboxd": 64.0
+        "imdb": 62.0,
+        "metacritic": 63.0,
+        "tomatoes": 78.0,
+        "popcorn": 84.0,
+        "letterboxd": 62.0
       },
       "score": {
-        "base_score": 65.1,
+        "base_score": 73.2,
+        "raw_adjustment": 0.0,
+        "adjustment": 0.0,
+        "adjustments": [],
+        "total_score": 73.2,
+        "sources_used": [
+          "tomatoes",
+          "popcorn",
+          "letterboxd",
+          "metacritic",
+          "imdb"
+        ]
+      },
+      "info_url": "https://www.themoviedb.org/movie/1314481"
+    },
+    {
+      "title": "I Want Your Sex",
+      "year": "2026",
+      "release_date": "2026-07-31",
+      "genres": [
+        "Comedy",
+        "Thriller",
+        "Mystery"
+      ],
+      "is_biopic": false,
+      "tmdb_votes": 185,
+      "ratings": {
+        "imdb": 58.0,
+        "metacritic": 67.0,
+        "tomatoes": 91.0,
+        "popcorn": 64.0,
+        "letterboxd": 62.0
+      },
+      "score": {
+        "base_score": 73.0,
+        "raw_adjustment": 0.0,
+        "adjustment": 0.0,
+        "adjustments": [],
+        "total_score": 73.0,
+        "sources_used": [
+          "tomatoes",
+          "popcorn",
+          "letterboxd",
+          "metacritic",
+          "imdb"
+        ]
+      },
+      "info_url": "https://www.themoviedb.org/movie/1288059"
+    },
+    {
+      "title": "Mortal Kombat II",
+      "year": "2026",
+      "release_date": "2026-07-24",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Adventure"
+      ],
+      "is_biopic": false,
+      "tmdb_votes": 2932,
+      "ratings": {
+        "imdb": 62.0,
+        "metacritic": 46.0,
+        "tomatoes": 63.0,
+        "popcorn": 86.0,
+        "letterboxd": 56.0
+      },
+      "score": {
+        "base_score": 65.0,
         "raw_adjustment": 8.0,
         "adjustment": 8.0,
         "adjustments": [
@@ -1615,7 +1312,7 @@
             "delta": 8.0
           }
         ],
-        "total_score": 73.1,
+        "total_score": 73.0,
         "sources_used": [
           "tomatoes",
           "popcorn",
@@ -1624,12 +1321,12 @@
           "imdb"
         ]
       },
-      "info_url": "https://www.themoviedb.org/movie/1567605"
+      "info_url": "https://www.themoviedb.org/movie/931285"
     },
     {
       "title": "Runner",
       "year": "2026",
-      "release_date": "2026-10-13",
+      "release_date": "2026-09-07",
       "genres": [
         "Action",
         "Comedy",
@@ -1661,73 +1358,68 @@
       "info_url": "https://www.themoviedb.org/movie/1377237"
     },
     {
-      "title": "The Cat in the Hat",
+      "title": "Facing El Chapo",
       "year": "2026",
-      "release_date": "2026-11-06",
+      "release_date": "2026-08-21",
       "genres": [
-        "Animation",
-        "Fantasy",
-        "Adventure",
-        "Family",
-        "Comedy"
+        "Crime",
+        "Action",
+        "Thriller"
       ],
       "is_biopic": false,
-      "tmdb_votes": 105,
+      "tmdb_votes": 1032,
       "ratings": {
-        "imdb": 63.0,
-        "metacritic": 45.0,
-        "tomatoes": 49.0,
-        "popcorn": 87.0,
-        "letterboxd": 60.0
+        "imdb": 67.0,
+        "popcorn": 78.0,
+        "letterboxd": 62.0
       },
       "score": {
-        "base_score": 61.0,
-        "raw_adjustment": 8.0,
-        "adjustment": 8.0,
-        "adjustments": [
-          {
-            "label": "Fantasy",
-            "delta": 8.0
-          }
-        ],
-        "total_score": 69.0,
+        "base_score": 71.0,
+        "raw_adjustment": 0.0,
+        "adjustment": 0.0,
+        "adjustments": [],
+        "total_score": 71.0,
         "sources_used": [
-          "tomatoes",
           "popcorn",
           "letterboxd",
-          "metacritic",
           "imdb"
         ]
       },
-      "info_url": "https://www.themoviedb.org/movie/1117898"
+      "info_url": "https://www.themoviedb.org/movie/1621552"
     },
     {
-      "title": "Werwulf",
+      "title": "Teenage Sex and Death at Camp Miasma",
       "year": "2026",
-      "release_date": "2026-12-25",
+      "release_date": "2026-08-07",
       "genres": [
-        "Horror"
+        "Comedy",
+        "Horror",
+        "Romance"
       ],
       "is_biopic": false,
-      "tmdb_votes": 68,
+      "tmdb_votes": 501,
       "ratings": {
-        "imdb": 75.0,
-        "metacritic": 67.0,
-        "tomatoes": 77.0,
-        "popcorn": 75.0,
-        "letterboxd": 76.0
+        "imdb": 64.0,
+        "metacritic": 90.0,
+        "tomatoes": 93.0,
+        "popcorn": 78.0,
+        "letterboxd": 72.0
       },
       "score": {
-        "base_score": 74.7,
-        "raw_adjustment": -6.0,
-        "adjustment": -6.0,
+        "base_score": 82.8,
+        "raw_adjustment": -14.0,
+        "adjustment": -12.0,
         "adjustments": [
           {
             "label": "Horror",
             "delta": -6.0
+          },
+          {
+            "label": "Romance",
+            "delta": -8.0
           }
         ],
-        "total_score": 68.7,
+        "total_score": 70.8,
         "sources_used": [
           "tomatoes",
           "popcorn",
@@ -1736,12 +1428,51 @@
           "imdb"
         ]
       },
-      "info_url": "https://www.themoviedb.org/movie/1421903"
+      "info_url": "https://www.themoviedb.org/movie/1240889"
+    },
+    {
+      "title": "Supergirl",
+      "year": "2026",
+      "release_date": "2026-07-28",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Science Fiction"
+      ],
+      "is_biopic": false,
+      "tmdb_votes": 2917,
+      "ratings": {
+        "imdb": 58.0,
+        "metacritic": 50.0,
+        "tomatoes": 52.0,
+        "popcorn": 71.0,
+        "letterboxd": 58.0
+      },
+      "score": {
+        "base_score": 58.0,
+        "raw_adjustment": 8.0,
+        "adjustment": 8.0,
+        "adjustments": [
+          {
+            "label": "Science Fiction",
+            "delta": 8.0
+          }
+        ],
+        "total_score": 66.0,
+        "sources_used": [
+          "tomatoes",
+          "popcorn",
+          "letterboxd",
+          "metacritic",
+          "imdb"
+        ]
+      },
+      "info_url": "https://www.themoviedb.org/movie/1081003"
     },
     {
       "title": "The Super Mario Galaxy Movie",
       "year": "2026",
-      "release_date": "2026-11-30",
+      "release_date": "2026-07-30",
       "genres": [
         "Family",
         "Comedy",
@@ -1750,7 +1481,7 @@
         "Animation"
       ],
       "is_biopic": false,
-      "tmdb_votes": 4125,
+      "tmdb_votes": 4131,
       "ratings": {
         "imdb": 62.0,
         "metacritic": 37.0,
@@ -1780,28 +1511,68 @@
       "info_url": "https://www.themoviedb.org/movie/1226863"
     },
     {
-      "title": "Digger",
+      "title": "The Drama",
       "year": "2026",
-      "release_date": "2026-10-02",
+      "release_date": "2026-07-31",
       "genres": [
+        "Romance",
         "Comedy",
         "Drama"
       ],
       "is_biopic": false,
-      "tmdb_votes": 731,
+      "tmdb_votes": 2336,
       "ratings": {
-        "imdb": 74.0,
-        "metacritic": 46.0,
-        "tomatoes": 52.0,
-        "popcorn": 77.0,
-        "letterboxd": 78.0
+        "imdb": 71.0,
+        "metacritic": 59.0,
+        "tomatoes": 76.0,
+        "popcorn": 78.0,
+        "letterboxd": 72.0
       },
       "score": {
-        "base_score": 63.4,
+        "base_score": 72.8,
+        "raw_adjustment": -8.0,
+        "adjustment": -8.0,
+        "adjustments": [
+          {
+            "label": "Romance",
+            "delta": -8.0
+          }
+        ],
+        "total_score": 64.8,
+        "sources_used": [
+          "tomatoes",
+          "popcorn",
+          "letterboxd",
+          "metacritic",
+          "imdb"
+        ]
+      },
+      "info_url": "https://www.themoviedb.org/movie/1325734"
+    },
+    {
+      "title": "In the Grey",
+      "year": "2026",
+      "release_date": "2026-09-12",
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "is_biopic": false,
+      "tmdb_votes": 1343,
+      "ratings": {
+        "imdb": 63.0,
+        "metacritic": 53.0,
+        "tomatoes": 53.0,
+        "popcorn": 82.0,
+        "letterboxd": 56.0
+      },
+      "score": {
+        "base_score": 61.7,
         "raw_adjustment": 0.0,
         "adjustment": 0.0,
         "adjustments": [],
-        "total_score": 63.4,
+        "total_score": 61.7,
         "sources_used": [
           "tomatoes",
           "popcorn",
@@ -1810,136 +1581,19 @@
           "imdb"
         ]
       },
-      "info_url": "https://www.themoviedb.org/movie/1248832"
-    },
-    {
-      "title": "Street Fighter",
-      "year": "2026",
-      "release_date": "2026-10-16",
-      "genres": [
-        "Action",
-        "Fantasy"
-      ],
-      "is_biopic": false,
-      "tmdb_votes": 793,
-      "ratings": {
-        "imdb": 58.0,
-        "metacritic": 43.0,
-        "tomatoes": 42.0,
-        "popcorn": 77.0,
-        "letterboxd": 54.0
-      },
-      "score": {
-        "base_score": 54.3,
-        "raw_adjustment": 8.0,
-        "adjustment": 8.0,
-        "adjustments": [
-          {
-            "label": "Fantasy",
-            "delta": 8.0
-          }
-        ],
-        "total_score": 62.3,
-        "sources_used": [
-          "tomatoes",
-          "popcorn",
-          "letterboxd",
-          "metacritic",
-          "imdb"
-        ]
-      },
-      "info_url": "https://www.themoviedb.org/movie/1153576"
-    },
-    {
-      "title": "Avengers: Doomsday",
-      "year": "2026",
-      "release_date": "2026-12-18",
-      "genres": [
-        "Science Fiction",
-        "Action",
-        "Adventure"
-      ],
-      "is_biopic": false,
-      "tmdb_votes": 1793,
-      "ratings": {
-        "imdb": 66.0,
-        "tomatoes": 39.0,
-        "popcorn": 79.0,
-        "letterboxd": 56.0,
-        "metacritic": 38.0
-      },
-      "score": {
-        "base_score": 54.1,
-        "raw_adjustment": 8.0,
-        "adjustment": 8.0,
-        "adjustments": [
-          {
-            "label": "Science Fiction",
-            "delta": 8.0
-          }
-        ],
-        "total_score": 62.1,
-        "sources_used": [
-          "tomatoes",
-          "popcorn",
-          "letterboxd",
-          "metacritic",
-          "imdb"
-        ]
-      },
-      "info_url": "https://www.themoviedb.org/movie/1003596"
-    },
-    {
-      "title": "Jumanji: Open World",
-      "year": "2026",
-      "release_date": "2026-12-25",
-      "genres": [
-        "Adventure",
-        "Comedy",
-        "Fantasy",
-        "Action"
-      ],
-      "is_biopic": false,
-      "tmdb_votes": 165,
-      "ratings": {
-        "imdb": 62.0,
-        "metacritic": 41.0,
-        "tomatoes": 41.0,
-        "popcorn": 78.0,
-        "letterboxd": 52.0
-      },
-      "score": {
-        "base_score": 54.0,
-        "raw_adjustment": 8.0,
-        "adjustment": 8.0,
-        "adjustments": [
-          {
-            "label": "Fantasy",
-            "delta": 8.0
-          }
-        ],
-        "total_score": 62.0,
-        "sources_used": [
-          "tomatoes",
-          "popcorn",
-          "letterboxd",
-          "metacritic",
-          "imdb"
-        ]
-      },
-      "info_url": "https://www.themoviedb.org/movie/1260649"
+      "info_url": "https://www.themoviedb.org/movie/1122573"
     },
     {
       "title": "The Dog Stars",
       "year": "2026",
-      "release_date": "2026-10-27",
+      "release_date": "2026-08-28",
       "genres": [
         "Action",
         "Thriller",
         "Science Fiction"
       ],
       "is_biopic": false,
-      "tmdb_votes": 1404,
+      "tmdb_votes": 1410,
       "ratings": {
         "imdb": 62.0,
         "metacritic": 49.0,
@@ -1971,7 +1625,7 @@
     {
       "title": "Moana",
       "year": "2026",
-      "release_date": "2026-10-21",
+      "release_date": "2026-07-10",
       "genres": [
         "Family",
         "Fantasy",
@@ -2009,24 +1663,24 @@
       "info_url": "https://www.themoviedb.org/movie/1108427"
     },
     {
-      "title": "Guarding Stars",
+      "title": "The Love Hypothesis",
       "year": "2026",
-      "release_date": "2026-11-18",
+      "release_date": "2026-09-23",
       "genres": [
         "Romance",
         "Comedy"
       ],
       "is_biopic": false,
-      "tmdb_votes": 372,
+      "tmdb_votes": 835,
       "ratings": {
-        "imdb": 61.0,
-        "metacritic": 55.0,
-        "tomatoes": 86.0,
-        "popcorn": 69.0,
-        "letterboxd": 48.0
+        "imdb": 68.0,
+        "metacritic": 59.0,
+        "tomatoes": 74.0,
+        "popcorn": 71.0,
+        "letterboxd": 62.0
       },
       "score": {
-        "base_score": 68.9,
+        "base_score": 68.6,
         "raw_adjustment": -8.0,
         "adjustment": -8.0,
         "adjustments": [
@@ -2035,7 +1689,7 @@
             "delta": -8.0
           }
         ],
-        "total_score": 60.9,
+        "total_score": 60.6,
         "sources_used": [
           "tomatoes",
           "popcorn",
@@ -2044,12 +1698,49 @@
           "imdb"
         ]
       },
-      "info_url": "https://www.themoviedb.org/movie/1551025"
+      "info_url": "https://www.themoviedb.org/movie/1032863"
+    },
+    {
+      "title": "Evil Dead Burn",
+      "year": "2026",
+      "release_date": "2026-07-10",
+      "genres": [
+        "Horror"
+      ],
+      "is_biopic": false,
+      "tmdb_votes": 2087,
+      "ratings": {
+        "imdb": 62.0,
+        "metacritic": 54.0,
+        "tomatoes": 70.0,
+        "popcorn": 74.0,
+        "letterboxd": 60.0
+      },
+      "score": {
+        "base_score": 66.3,
+        "raw_adjustment": -6.0,
+        "adjustment": -6.0,
+        "adjustments": [
+          {
+            "label": "Horror",
+            "delta": -6.0
+          }
+        ],
+        "total_score": 60.3,
+        "sources_used": [
+          "tomatoes",
+          "popcorn",
+          "letterboxd",
+          "metacritic",
+          "imdb"
+        ]
+      },
+      "info_url": "https://www.themoviedb.org/movie/1212763"
     },
     {
       "title": "Mutiny",
       "year": "2026",
-      "release_date": "2026-12-01",
+      "release_date": "2026-08-21",
       "genres": [
         "Action",
         "Thriller"
@@ -2080,36 +1771,38 @@
       "info_url": "https://www.themoviedb.org/movie/1288445"
     },
     {
-      "title": "The Angry Birds Movie 3",
+      "title": "Practical Magic 2",
       "year": "2026",
-      "release_date": "2026-12-23",
+      "release_date": "2026-09-11",
       "genres": [
-        "Animation",
-        "Adventure",
-        "Comedy",
-        "Family",
-        "Science Fiction"
+        "Romance",
+        "Fantasy",
+        "Comedy"
       ],
       "is_biopic": false,
-      "tmdb_votes": 24,
+      "tmdb_votes": 507,
       "ratings": {
-        "imdb": 55.0,
-        "metacritic": 43.0,
-        "tomatoes": 28.0,
-        "popcorn": 82.0,
-        "letterboxd": 50.0
+        "imdb": 59.0,
+        "metacritic": 44.0,
+        "tomatoes": 36.0,
+        "popcorn": 90.0,
+        "letterboxd": 56.0
       },
       "score": {
-        "base_score": 49.8,
-        "raw_adjustment": 8.0,
-        "adjustment": 8.0,
+        "base_score": 56.0,
+        "raw_adjustment": 0.0,
+        "adjustment": 0.0,
         "adjustments": [
           {
-            "label": "Science Fiction",
+            "label": "Romance",
+            "delta": -8.0
+          },
+          {
+            "label": "Fantasy",
             "delta": 8.0
           }
         ],
-        "total_score": 57.8,
+        "total_score": 56.0,
         "sources_used": [
           "tomatoes",
           "popcorn",
@@ -2118,31 +1811,36 @@
           "imdb"
         ]
       },
-      "info_url": "https://www.themoviedb.org/movie/1300926"
+      "info_url": "https://www.themoviedb.org/movie/1302904"
     },
     {
-      "title": "Ghost Soldier",
+      "title": "Michael",
       "year": "2026",
-      "release_date": "2026-11-11",
+      "release_date": "2026-08-10",
       "genres": [
-        "Action",
-        "Thriller"
+        "Music",
+        "Drama"
       ],
-      "is_biopic": false,
-      "tmdb_votes": 221,
+      "is_biopic": true,
+      "tmdb_votes": 5019,
       "ratings": {
-        "imdb": 60.0,
-        "metacritic": 41.0,
-        "tomatoes": 42.0,
-        "popcorn": 90.0,
-        "letterboxd": 50.0
+        "imdb": 73.0,
+        "metacritic": 39.0,
+        "tomatoes": 37.0,
+        "popcorn": 97.0,
+        "letterboxd": 72.0
       },
       "score": {
-        "base_score": 56.9,
-        "raw_adjustment": 0.0,
-        "adjustment": 0.0,
-        "adjustments": [],
-        "total_score": 56.9,
+        "base_score": 61.1,
+        "raw_adjustment": -6.0,
+        "adjustment": -6.0,
+        "adjustments": [
+          {
+            "label": "Biopic",
+            "delta": -6.0
+          }
+        ],
+        "total_score": 55.1,
         "sources_used": [
           "tomatoes",
           "popcorn",
@@ -2151,12 +1849,12 @@
           "imdb"
         ]
       },
-      "info_url": "https://www.themoviedb.org/movie/1562642"
+      "info_url": "https://www.themoviedb.org/movie/936075"
     },
     {
       "title": "Fall 2: Deadpoint",
       "year": "2026",
-      "release_date": "2026-10-06",
+      "release_date": "2026-09-02",
       "genres": [
         "Thriller"
       ],
@@ -2188,13 +1886,13 @@
     {
       "title": "Insidious: Out of the Further",
       "year": "2026",
-      "release_date": "2026-10-06",
+      "release_date": "2026-08-21",
       "genres": [
         "Horror",
         "Thriller"
       ],
       "is_biopic": false,
-      "tmdb_votes": 1224,
+      "tmdb_votes": 1227,
       "ratings": {
         "imdb": 60.0,
         "metacritic": 47.0,
@@ -2224,28 +1922,34 @@
       "info_url": "https://www.themoviedb.org/movie/1291595"
     },
     {
-      "title": "The Mongoose",
+      "title": "Onslaught",
       "year": "2026",
-      "release_date": "2026-10-30",
+      "release_date": "2026-09-04",
       "genres": [
         "Action",
+        "Horror",
         "Thriller"
       ],
       "is_biopic": false,
-      "tmdb_votes": 368,
+      "tmdb_votes": 244,
       "ratings": {
-        "imdb": 50.0,
-        "metacritic": 49.0,
-        "tomatoes": 35.0,
-        "popcorn": 79.0,
-        "letterboxd": 44.0
+        "imdb": 54.0,
+        "metacritic": 57.0,
+        "tomatoes": 58.0,
+        "popcorn": 60.0,
+        "letterboxd": 54.0
       },
       "score": {
-        "base_score": 51.0,
-        "raw_adjustment": 0.0,
-        "adjustment": 0.0,
-        "adjustments": [],
-        "total_score": 51.0,
+        "base_score": 57.3,
+        "raw_adjustment": -6.0,
+        "adjustment": -6.0,
+        "adjustments": [
+          {
+            "label": "Horror",
+            "delta": -6.0
+          }
+        ],
+        "total_score": 51.3,
         "sources_used": [
           "tomatoes",
           "popcorn",
@@ -2254,95 +1958,36 @@
           "imdb"
         ]
       },
-      "info_url": "https://www.themoviedb.org/movie/1294189"
+      "info_url": "https://www.themoviedb.org/movie/1284046"
     },
     {
-      "title": "Recep Ivedik 8 | Part 1: On Tab",
+      "title": "Lee Cronin's The Mummy",
       "year": "2026",
-      "release_date": "2026-12-11",
+      "release_date": "2026-07-03",
       "genres": [
-        "Comedy"
+        "Horror",
+        "Mystery"
       ],
       "is_biopic": false,
-      "tmdb_votes": 23,
+      "tmdb_votes": 2976,
       "ratings": {
-        "imdb": 47.0,
-        "letterboxd": 52.0
-      },
-      "score": {
-        "base_score": 50.0,
-        "raw_adjustment": 0.0,
-        "adjustment": 0.0,
-        "adjustments": [],
-        "total_score": 50.0,
-        "sources_used": [
-          "letterboxd",
-          "imdb"
-        ]
-      },
-      "info_url": "https://www.themoviedb.org/movie/1584720"
-    },
-    {
-      "title": "Verity",
-      "year": "2026",
-      "release_date": "2026-10-02",
-      "genres": [
-        "Mystery",
-        "Thriller"
-      ],
-      "is_biopic": false,
-      "tmdb_votes": 1032,
-      "ratings": {
-        "imdb": 60.0,
-        "metacritic": 44.0,
-        "tomatoes": 31.0,
+        "imdb": 61.0,
+        "metacritic": 47.0,
+        "tomatoes": 45.0,
         "popcorn": 71.0,
         "letterboxd": 52.0
       },
       "score": {
-        "base_score": 49.0,
-        "raw_adjustment": 0.0,
-        "adjustment": 0.0,
-        "adjustments": [],
-        "total_score": 49.0,
-        "sources_used": [
-          "tomatoes",
-          "popcorn",
-          "letterboxd",
-          "metacritic",
-          "imdb"
-        ]
-      },
-      "info_url": "https://www.themoviedb.org/movie/1283515"
-    },
-    {
-      "title": "Focker In-Law",
-      "year": "2026",
-      "release_date": "2026-11-25",
-      "genres": [
-        "Comedy",
-        "Romance"
-      ],
-      "is_biopic": false,
-      "tmdb_votes": 256,
-      "ratings": {
-        "imdb": 62.0,
-        "metacritic": 40.0,
-        "tomatoes": 36.0,
-        "popcorn": 85.0,
-        "letterboxd": 60.0
-      },
-      "score": {
-        "base_score": 55.0,
-        "raw_adjustment": -8.0,
-        "adjustment": -8.0,
+        "base_score": 54.4,
+        "raw_adjustment": -6.0,
+        "adjustment": -6.0,
         "adjustments": [
           {
-            "label": "Romance",
-            "delta": -8.0
+            "label": "Horror",
+            "delta": -6.0
           }
         ],
-        "total_score": 47.0,
+        "total_score": 48.4,
         "sources_used": [
           "tomatoes",
           "popcorn",
@@ -2351,83 +1996,12 @@
           "imdb"
         ]
       },
-      "info_url": "https://www.themoviedb.org/movie/1400336"
-    },
-    {
-      "title": "The Man with the Bag",
-      "year": "2026",
-      "release_date": "2026-12-02",
-      "genres": [
-        "Family",
-        "Comedy",
-        "Action",
-        "Fantasy"
-      ],
-      "is_biopic": false,
-      "tmdb_votes": 618,
-      "ratings": {
-        "imdb": 56.0,
-        "metacritic": 38.0,
-        "tomatoes": 24.0,
-        "popcorn": 50.0,
-        "letterboxd": 44.0
-      },
-      "score": {
-        "base_score": 38.8,
-        "raw_adjustment": 8.0,
-        "adjustment": 8.0,
-        "adjustments": [
-          {
-            "label": "Fantasy",
-            "delta": 8.0
-          }
-        ],
-        "total_score": 46.8,
-        "sources_used": [
-          "tomatoes",
-          "popcorn",
-          "letterboxd",
-          "metacritic",
-          "imdb"
-        ]
-      },
-      "info_url": "https://www.themoviedb.org/movie/1137888"
-    },
-    {
-      "title": "King",
-      "year": "2026",
-      "release_date": "2026-12-23",
-      "genres": [
-        "Action",
-        "Thriller"
-      ],
-      "is_biopic": false,
-      "tmdb_votes": 21,
-      "ratings": {
-        "imdb": 60.0,
-        "tomatoes": 27.0,
-        "popcorn": 62.0,
-        "letterboxd": 46.0
-      },
-      "score": {
-        "base_score": 44.5,
-        "raw_adjustment": 0.0,
-        "adjustment": 0.0,
-        "adjustments": [],
-        "total_score": 44.5,
-        "sources_used": [
-          "tomatoes",
-          "popcorn",
-          "letterboxd",
-          "imdb"
-        ]
-      },
-      "info_url": "https://www.themoviedb.org/movie/1145110"
+      "info_url": "https://www.themoviedb.org/movie/1304313"
     },
     {
       "title": "The Fix",
       "year": "2026",
-      "release_date": "2026-10-13",
+      "release_date": "2026-09-11",
       "genres": [
         "Action",
         "Thriller"
@@ -2458,27 +2032,27 @@
       "info_url": "https://www.themoviedb.org/movie/1228834"
     },
     {
-      "title": "Bad Day",
+      "title": "Scary Movie",
       "year": "2026",
-      "release_date": "2026-12-11",
+      "release_date": "2026-07-21",
       "genres": [
         "Comedy"
       ],
       "is_biopic": false,
-      "tmdb_votes": 328,
+      "tmdb_votes": 2272,
       "ratings": {
-        "imdb": 57.0,
-        "metacritic": 33.0,
-        "tomatoes": 35.0,
-        "popcorn": 46.0,
-        "letterboxd": 48.0
+        "imdb": 47.0,
+        "metacritic": 38.0,
+        "tomatoes": 23.0,
+        "popcorn": 62.0,
+        "letterboxd": 46.0
       },
       "score": {
-        "base_score": 41.6,
+        "base_score": 40.9,
         "raw_adjustment": 0.0,
         "adjustment": 0.0,
         "adjustments": [],
-        "total_score": 41.6,
+        "total_score": 40.9,
         "sources_used": [
           "tomatoes",
           "popcorn",
@@ -2487,35 +2061,32 @@
           "imdb"
         ]
       },
-      "info_url": "https://www.themoviedb.org/movie/1515392"
+      "info_url": "https://www.themoviedb.org/movie/1273221"
     },
     {
-      "title": "Other Mommy",
+      "title": "Rosebush Pruning",
       "year": "2026",
-      "release_date": "2026-10-09",
+      "release_date": "2026-07-24",
       "genres": [
-        "Horror"
+        "Comedy",
+        "Drama",
+        "Thriller"
       ],
       "is_biopic": false,
-      "tmdb_votes": 850,
+      "tmdb_votes": 88,
       "ratings": {
-        "imdb": 53.0,
-        "metacritic": 39.0,
-        "tomatoes": 19.0,
-        "popcorn": 47.0,
-        "letterboxd": 44.0
+        "imdb": 51.0,
+        "metacritic": 45.0,
+        "tomatoes": 16.0,
+        "popcorn": 44.0,
+        "letterboxd": 48.0
       },
       "score": {
-        "base_score": 36.1,
-        "raw_adjustment": -6.0,
-        "adjustment": -6.0,
-        "adjustments": [
-          {
-            "label": "Horror",
-            "delta": -6.0
-          }
-        ],
-        "total_score": 30.1,
+        "base_score": 35.6,
+        "raw_adjustment": 0.0,
+        "adjustment": 0.0,
+        "adjustments": [],
+        "total_score": 35.6,
         "sources_used": [
           "tomatoes",
           "popcorn",
@@ -2524,7 +2095,77 @@
           "imdb"
         ]
       },
-      "info_url": "https://www.themoviedb.org/movie/1400837"
+      "info_url": "https://www.themoviedb.org/movie/1130948"
+    },
+    {
+      "title": "The Last Sunrise",
+      "year": "2026",
+      "release_date": "2026-08-26",
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "is_biopic": false,
+      "tmdb_votes": 261,
+      "ratings": {
+        "imdb": 56.0,
+        "tomatoes": 36.0,
+        "popcorn": 40.0,
+        "letterboxd": 54.0
+      },
+      "score": {
+        "base_score": 42.7,
+        "raw_adjustment": -8.0,
+        "adjustment": -8.0,
+        "adjustments": [
+          {
+            "label": "Romance",
+            "delta": -8.0
+          }
+        ],
+        "total_score": 34.7,
+        "sources_used": [
+          "tomatoes",
+          "popcorn",
+          "letterboxd",
+          "imdb"
+        ]
+      },
+      "info_url": "https://www.themoviedb.org/movie/1516698"
+    },
+    {
+      "title": "Drawn Together",
+      "year": "2026",
+      "release_date": "2026-09-09",
+      "genres": [
+        "Romance",
+        "Thriller"
+      ],
+      "is_biopic": false,
+      "tmdb_votes": 265,
+      "ratings": {
+        "imdb": 54.0,
+        "tomatoes": 36.0,
+        "letterboxd": 50.0
+      },
+      "score": {
+        "base_score": 42.5,
+        "raw_adjustment": -8.0,
+        "adjustment": -8.0,
+        "adjustments": [
+          {
+            "label": "Romance",
+            "delta": -8.0
+          }
+        ],
+        "total_score": 34.5,
+        "sources_used": [
+          "tomatoes",
+          "letterboxd",
+          "imdb"
+        ]
+      },
+      "info_url": "https://www.themoviedb.org/movie/1440098"
     }
   ]
 }
